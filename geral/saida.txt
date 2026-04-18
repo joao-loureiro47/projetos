@@ -1,0 +1,1337 @@
+nome|food_type|calorias|gorduras|carboidratos|proteinas
+|"Grupo e subgrupos
+ (Classificação FoodEx2 Níveis 1 a 3)"||||
+Nome do alimento|Nível 1 |Nível 3 |"Energia
+[kJ] "|"Ácidos gordos trans 
+[g]"|"Fibra  
+[g]"
+Abacate, Hass|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|726|0|3
+Abóbora cristalizada|Produtos hortícolas e derivados|Produtos hortícolas cristalizados ou conservados com açúcar|1240|0|0.7
+Abóbora crua|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|47|0|0.7
+Abrótea cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|334|0|0
+Abrótea crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|296|0|0
+Açafrão|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Flores ou partes de flores, utilizadas como especiarias ou similares|1490|0|3.9
+Açafrão-da-índia seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiaria de de raízes e tubérculos|1300|0|22.7
+Acelga crua|Produtos hortícolas e derivados|Folhas do tipo espinafre|97|0|1.6
+Açorda|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|435|0.6|1
+Açorda à alentejana|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|400|0|0.9
+Açorda de bacalhau|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|290|0|0.5
+Açorda de marisco|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|216|0|0.4
+Açorda de ovo|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|454|0|0.9
+Açúcar amarelo|Açúcar e similares, confeitaria e sobremesas doces à base de água|Açúcares (mono e dissacarídeos)|1660|0|0
+Açúcar branco|Açúcar e similares, confeitaria e sobremesas doces à base de água|Açúcares (mono e dissacarídeos)|1690|0|0
+Agrião cru|Produtos hortícolas e derivados|Agriões e similares-|122|0|3
+"Água mineral natural gaseificada, ""Água Castello"""|Água e bebidas à base de água|Água engarrafada|0|0|0
+"Água mineral natural gaseificada, ""Vimeiro"""|Água e bebidas à base de água|Água engarrafada|0|0|0
+"Água mineral natural gasocarbónica, ""Pedras Salgadas"""|Água e bebidas à base de água|Água engarrafada|0|0|0
+"Água mineral natural, ""Luso"""|Água e bebidas à base de água|Água engarrafada|0|0|0
+Água, rede pública de abastecimento (Lisboa)|Água e bebidas à base de água|Água não engarrafada|0|0|0
+Aguardente|Bebidas alcoólicas|Bebidas espirituosas não açucaradas|1280|0|0
+Aipo cru|Produtos hortícolas e derivados|Ervas aromáticas|64|0|2
+Alcachofra cozida|Produtos hortícolas e derivados|Alcachofras e similatres|193|0|5.6
+Alcachofra crua|Produtos hortícolas e derivados|Alcachofras e similatres|214|0|5
+Alcaparras (picles)|Produtos hortícolas e derivados|Hortícolas fermentados ou em conserva|183|0|3.2
+Alecrim fresco|Produtos hortícolas e derivados|Ervas aromáticas|478|0|7.7
+Alecrim, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1580|0|17.7
+Alface|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|62|0|1.3
+Alface roxa|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|61|0|0.9
+Alheira cozida sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1130|0|1.4
+Alheira crua|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1290|0.1|1.4
+Alheira grelhada sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1260|0.1|1.5
+Alho cru|Produtos hortícolas e derivados|Alho e similares|303|0|3
+Alho em pó|Produtos hortícolas e derivados|Horticolas secos|1310|0|10
+Alho-francês cru|Produtos hortícolas e derivados|Alhos francês e similares|110|0|2.4
+Almôndegas de porco|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|983|0.1|2.2
+Almôndegas de vaca|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1050|0.6|0.7
+Almôndegas de vaca e porco |Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1010|0.3|0.2
+Amêijoa aberta ao natural sem sal|Peixes, mariscos, anfíbios, répteis e invertebrados|Amêijoas e berbigões|553|0|0
+Amêijoa crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Amêijoas e berbigões|276|0|0
+Amêijoas à Bulhão Pato|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|374|0|0.4
+Ameixa branca|Frutos e produtos derivados de frutos|Frutos de caroço|171|0|1.6
+Ameixa encarnada|Frutos e produtos derivados de frutos|Frutos de caroço|172|0|1.9
+Ameixa rainha Cláudia|Frutos e produtos derivados de frutos|Frutos de caroço|242|0|2.3
+Ameixa seca|Frutos e produtos derivados de frutos|Frutos secados|834|0|15.6
+Ameixa, conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|486|0|1
+Amêndoa, miolo, com pele|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2660|0|12
+Amêndoa, miolo, torrada, sem pele|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2690|0|12.2
+Amendoim, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2440|0|8.8
+Amendoim, miolo, torrado com sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2540|0|8.3
+Amendoim, miolo, torrado sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2500|0|8.9
+Amora|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|179|0|4.6
+Ananás |Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|201|0|1.2
+Ananás desidratado|Frutos e produtos derivados de frutos|Frutos secados|1540|0|9.2
+Ananás, conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|417|0|1
+Anchova, conserva em óleo, escorrido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|798|0.5|0
+Anona|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|349|0|2.4
+Anona desidratada|Frutos e produtos derivados de frutos|Frutos secados|1480|0|10.2
+Arroz à valenciana|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|463|0|0.8
+Arroz agulha cru|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1470|0|2.1
+Arroz carolino branqueado cru|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1520|0|2.2
+Arroz cozido simples|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|532|0|0.8
+Arroz de bacalhau|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|379|0|0.9
+Arroz de bacalhau com margarina|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|383|0|0.7
+Arroz de cabidela|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|444|0|0.5
+Arroz de cenoura com azeite|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|533|0|1.1
+Arroz de ervilhas|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|361|0|1
+Arroz de feijão|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|584|0|1.9
+Arroz de frango|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|860|0|1
+Arroz de frango com feijão e chouriço|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|489|0.1|1.4
+Arroz de frango malandrinho à moda de Monção|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|554|0|0.4
+Arroz de gambas|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|397|0|0.5
+Arroz de lulas|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|276|0|0.4
+Arroz de manteiga|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|1110|0.3|1.2
+Arroz de marisco|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|305|0|0.4
+Arroz de pato|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|484|0|0.3
+Arroz de peixe|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|525|0|0.7
+Arroz de peixe com ervilhas|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|465|0|1.9
+Arroz de polvo com azeite|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|532|0|0.4
+Arroz de polvo com tomate |Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|534|0|0.6
+Arroz de polvo com tomate e vinho|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|376|0|0.4
+Arroz de tamboril|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|363|0|0.6
+Arroz de tamboril malandrinho|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|283|0|0.6
+Arroz de tomate com azeite|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|541|0|1.2
+Arroz de tomate com margarina|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|513|0|1.2
+Arroz de tomate malandrinho|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|553|0|1.2
+Arroz doce|Leite e produtos lácteos|Sobremesas de colher à base de leite|987|0.1|0.4
+Arroz integral cru|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1490|0|3.8
+Atum conserva em óleo|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|894|0.2|0
+Atum de cebolada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|561|0|1
+Atum fresco cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|591|0|0
+Atum fresco grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|697|0|0
+Avelã, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2840|0|6.1
+Azeite (4 marcas)|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3700|0|0
+Azeitona|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|740|0|4
+Bacalhau à Brás|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|683|0|0.8
+Bacalhau à Brás com azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|809|0|0.8
+Bacalhau à Brás com azeite e azeitonas|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|389|0|1.1
+Bacalhau à Gomes de Sá|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|581|0|1.4
+Bacalhau à Gomes de Sá, com azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|666|0|1.1
+Bacalhau assado no forno com azeite|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|571|0|0.3
+Bacalhau com natas|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|414|0.1|1
+Bacalhau com natas, com queijo ralado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|693|0.4|0.9
+Bacalhau cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|449|0|0
+Bacalhau fresco cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|354|0|0
+Bacalhau fresco cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|321|0|0
+Bacalhau grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|521|0|0
+Bacalhau seco e salgado, demolhado cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|338|0|0
+Baço de porco|Carne e produtos cárneos|Vísceras comestíveis de mamíferos, não musculares, com excepção de fígado e rim|450|0|0
+Bacon|Carne e produtos cárneos|Carne crua curada (ou temperada)|1510|0.1|0
+Bacon, grelhado sem adição de sal|Carne e produtos cárneos|Carne crua curada (ou temperada)|1540|0.1|0
+Bagas goji secas|Produtos hortícolas e derivados|Solanaceas|1280|0|12.8
+Banana|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|441|0|3.1
+Banha de porco|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem animal (gorduras processadas a partir de tecidos animais)|3680|0.4|0
+Base em pó para bebida de ananás|Água e bebidas à base de água|Misturas de bebidas|1570|0|0
+Base em pó para bebida de laranja|Água e bebidas à base de água|Misturas de bebidas|1590|0|0
+Batata assada com pele, sem sal (só a polpa)|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Batatas e similares|383|0|1.7
+Batata assada no forno|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Batatas e similares|670|0|2.1
+Batata cozida|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Batatas e similares|368|0|1.6
+Batata crua|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Batatas e similares|382|0|1.6
+Batata doce assada|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Raízes e tubérculos de vegetais tropicais|522|0|3
+Batata doce crua|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Raízes e tubérculos de vegetais tropicais|520|0|2.7
+Batata estufada com cebola, azeite e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|406|0|1.4
+Batata frita caseira (em palitos)|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|951|0.1|2.4
+Batata frita, de pacote (em rodelas)|Pratos compostos|Batatas fritas, aperitivos e similares produzidos a partir de massa|2260|0.4|10.7
+Batata, fécula|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Amido de batata|1470|0|0.1
+Bebida à base de soja com açúcar, com cálcio, sal e aromas|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|220|0|1.2
+Bebida à base de soja com açúcar, sal e aromas|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|257|0|0.3
+Bebida à base de soja natural, sem açúcar e sem sal|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|154|0|0.3
+Bebida refrigerante, cola|Água e bebidas à base de água|Refrigerantes|153|0|0
+Bebida refrigerante, cola sem açúcar|Água e bebidas à base de água|Refrigerantes|0|0|0
+Bebida refrigerante, gasosa|Água e bebidas à base de água|Refrigerantes|119|0|0
+Bebida refrigerante, laranja|Água e bebidas à base de água|Refrigerantes|179|0|0
+Beldroega crua|Produtos hortícolas e derivados|Folhas do tipo espinafre|54|0|2.5
+Berbigão aberto ao natural sem sal|Peixes, mariscos, anfíbios, répteis e invertebrados|Amêijoas e berbigões|501|0|0
+Berbigão cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Amêijoas e berbigões|250|0|0
+Beringela crua|Produtos hortícolas e derivados|Solanaceas|90|0|2.5
+Beringela grelhada com azeite|Produtos hortícolas e derivados|Solanaceas|410|0|4.4
+Besugo cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|431|0|0
+Beterraba (raiz) cozida sem sal|Produtos hortícolas e derivados|Beterrabas e similares|95|0|2.5
+Beterraba (raiz) crua|Produtos hortícolas e derivados|Beterrabas e similares|97|0|2.6
+Bife de atum fresco, estufado com azeite e vinho|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|818|0|0
+Bife de cavalo, alcatra crua|Carne e produtos cárneos|Carne de mamíferos|488|0.2|0
+Bife de cavalo, alcatra frita com manteiga|Carne e produtos cárneos|Carne de mamíferos|740|0.4|0
+Bife de cavalo, alcatra frita com margarina|Carne e produtos cárneos|Carne de mamíferos|737|0.2|0
+Bife de cavalo, alcatra frita, sem molho|Carne e produtos cárneos|Carne de mamíferos|620|0.2|0
+Bife de espadarte, estufado com azeite e vinho|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|636|0|0
+Bife de porco grelhado|Carne e produtos cárneos|Carne de mamíferos|843|0.3|0.9
+Bife de vaca (valor médio de acém, alcatra e lombo) cru|Carne e produtos cárneos|Carne de mamíferos|514|0.2|0
+Bife de vaca (valor médio de acém, alcatra e lombo) frito com manteiga|Carne e produtos cárneos|Carne de mamíferos|839|0.5|0
+Bife de vaca (valor médio de acém, alcatra e lombo) frito, sem molho|Carne e produtos cárneos|Carne de mamíferos|767|0.4|0
+Bife de vaca (valor médio de acém, alcatra e lombo) grelhado|Carne e produtos cárneos|Carne de mamíferos|686|0.3|0
+Bife de vaca à café|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|941|0.7|0.5
+Bife de vaca à Marrare com manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1520|1.3|0.1
+Bife de vaca à Marrare com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1500|0.3|0.1
+Bife de vaca com ovo a cavalo com banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|947|0.3|0.3
+Bife de vaca com ovo a cavalo com manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|830|0.5|0.3
+Bife de vitela cru|Carne e produtos cárneos|Carne de mamíferos|623|0.4|0
+Bife de vitela frito|Carne e produtos cárneos|Carne de mamíferos|952|0.3|0.7
+Biscoitos caseiros|Cereais e produtos à base de cereais|Biscoitos/bolachas|1780|0.3|1.9
+Biscoitos limão|Cereais e produtos à base de cereais|Biscoitos/bolachas|1620|0|1.8
+Biscoitos, argolas|Cereais e produtos à base de cereais|Biscoitos/bolachas|1900|0|1.1
+Biscoitos, línguas de gato|Cereais e produtos à base de cereais|Biscoitos/bolachas|1600|0.1|1.8
+Biscoitos, línguas de veado|Cereais e produtos à base de cereais|Biscoitos/bolachas|1990|1.3|1.8
+Biscoitos, palitos la Reine|Cereais e produtos à base de cereais|Biscoitos/bolachas|1610|0.1|1.8
+Bola de Berlim sem creme|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1680|0.2|3
+"Bolacha ""Belga"""|Cereais e produtos à base de cereais|Biscoitos/bolachas|2050|0.1|1
+"Bolacha ""Cream cracker"""|Cereais e produtos à base de cereais|"""Bolachas e """"Grissinos"""""""|1860|0.2|3.1
+"Bolacha ""waffer"" baunilha"|Cereais e produtos à base de cereais|Biscoitos/bolachas|2350|1.6|1
+Bolacha água e sal|Cereais e produtos à base de cereais|"""Bolachas e """"Grissinos"""""""|1890|0.2|3.2
+Bolacha aveia|Cereais e produtos à base de cereais|Biscoitos/bolachas|1860|0.8|4
+Bolacha chocolate|Cereais e produtos à base de cereais|Biscoitos/bolachas|1970|0.2|3
+Bolacha integral (trigo)|Cereais e produtos à base de cereais|Biscoitos/bolachas|1890|0.7|6
+Bolacha manteiga|Cereais e produtos à base de cereais|Biscoitos/bolachas|2030|0.7|3
+Bolacha Maria|Cereais e produtos à base de cereais|Biscoitos/bolachas|1840|0.1|2.1
+Bolacha torrada|Cereais e produtos à base de cereais|Biscoitos/bolachas|1840|0.1|2.1
+Bolo de arroz|Cereais e produtos à base de cereais|Bolos|1700|0.7|1.1
+Bolo de bolacha Maria|Cereais e produtos à base de cereais|Bolos|1630|0.7|0.8
+Bolo de chocolate|Cereais e produtos à base de cereais|Bolos|1930|1|3.8
+Bolo de coco|Cereais e produtos à base de cereais|Bolos|1890|0.7|3.4
+Bolo ferradura|Cereais e produtos à base de cereais|Pastelaria diversa|1480|0|1.9
+Bolo inglês|Cereais e produtos à base de cereais|Bolos|1600|0.2|3.2
+Bolo-Rei|Cereais e produtos à base de cereais|Bolos|1710|0.4|2.1
+Brandy|Bebidas alcoólicas|Bebidas espirituosas não açucaradas|1020|0|0
+Brócolos cozidos|Produtos hortícolas e derivados|Brócolos e similares|114|0|2.3
+Brócolos crus|Produtos hortícolas e derivados|Brócolos e similares|134|0|2.6
+Bulgur|Cereais e produtos à base de cereais|Sêmola|1460|0|8
+Búzio cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Abalones, búzios, conchas|349|0|0
+Cabeça de porco|Carne e produtos cárneos|Outros produtos do abate de mamiferos|1470|0|0
+Cação cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|347|0|0
+Cação frito|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|714|0|0.1
+Cacau em pó|Café, cacau, chá e tisanas|Ingredientes de cacau|1480|0|12.1
+Cachaço de vaca cru|Carne e produtos cárneos|Carne de mamíferos|574|0.2|0
+Cachucho cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|337|0|0
+Café solúvel em pó com cafeína|Café, cacau, chá e tisanas|Ingredientes de café|1140|0|21.5
+Café solúvel em pó descafeinado|Café, cacau, chá e tisanas|Ingredientes de café|1150|0|21.5
+Café, infusão - bica (3 marcas)|Café, cacau, chá e tisanas|Bebidas de café|16|0|0
+Café, infusão - café de cafeteira (3 marcas)|Café, cacau, chá e tisanas|Bebidas de café|9|0|0
+Café, infusão - carioca (2 marcas)|Café, cacau, chá e tisanas|Bebidas de café|9|0|0
+Café, infusão - valor médio (bica 60% e café de cafeteira 40%)|Café, cacau, chá e tisanas|Bebidas de café|14|0|0
+Caldeirada de bacalhau|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|279|0|1.2
+Caldeirada de bacalhau com enchidos e massa|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|610|0|1.5
+Caldeirada de cabrito com azeite e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|500|0.1|0.9
+Caldeirada de cabrito com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|488|0.1|0.9
+Caldeirada de enguias|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|709|0|1.1
+Caldeirada de enguias à moda de Aveiro|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1010|0|0.7
+Caldeirada de pargo e peixe-espada-preto|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|575|0|0.8
+Caldeirada de peixe|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|350|0|0.8
+Caldeirada de safio com amêijoas|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|335|0|0.9
+Caldeirada de safio com batatas|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|339|0|1.3
+Caldeirada de safio, raia e tamboril|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|412|0|1.3
+Caldo preparado com cubo de carne de galinha (diluição 2%)|Temperos, molhos e condimentos|Cubos de caldo ou granulado (base de caldo)|20|0|0
+Caldo preparado com cubo de carne de vaca (diluição 2%)|Temperos, molhos e condimentos|Cubos de caldo ou granulado (base de caldo)|18|0|0
+Camarão cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Camarões e gambas|421|0|0
+Camarão cozido sem sal|Peixes, mariscos, anfíbios, répteis e invertebrados|Camarões e gambas|389|0|0
+Camarão cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Camarões e gambas|327|0|0
+Canela moída|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de cascas|1320|0|24.4
+Canja de frango com aipo|Pratos compostos|Sopas (prontas a comer)|236|0|0.2
+Canja de frango com massa|Pratos compostos|Sopas (prontas a comer)|258|0|0.2
+Canónigos crus|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|100|0|2.1
+Cantarilho (Redfish) assado com cebola, tomate, azeite e bacon|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|593|0|0.4
+Cantarilho (Redfish) com batata, no forno|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|452|0|1.1
+Cantarilho (Redfish) cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|417|0|0
+Cantarilho (Redfish) cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|424|0|0
+Cantarilho (Redfish) no forno|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|481|0|0.5
+Caracol cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Invertebrados terrestres|360|0|0
+Carambola|Frutos e produtos derivados de frutos|Frutos diversos com casca comestível|171|0|1.7
+Carapau cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|442|0|0
+Carapau frito|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|780|0|0
+Carapau grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|584|0|0
+Cardamomo verde|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1410|0|19
+Caril em pó|Temperos, molhos e condimentos|Misturas de temperos|1420|0|33.2
+Carne à bolonhesa|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|992|0.3|1.5
+Carne à jardineira|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|585|0.2|3.1
+Carne de porco à alentejana|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|951|0.1|0.3
+Carne de porco à alentejana sem massa de pimentão|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|764|0.1|0.1
+Caseína|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Proteína de leite|1520|0|0
+Castanha assada com sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|937|0|7
+Castanha cozida sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|738|0|5.5
+Castanha de caju torrada  e salgada|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2540|0|3.3
+Castanha de caju torrada, sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2540|0|3.3
+Castanha do Brasil|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2840|0.1|20.5
+Castanha pilada|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Derivados primários de frutos de casca rija e sementes semelhantes|1440|0|11.3
+Castanha, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|819|0|6.1
+Cavala cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|800|0.3|0
+Cavala crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|841|0.3|0
+Cavala em filetes, conserva em azeite|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|763|0.2|0
+Cavala grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|799|0.3|0.7
+Cavala no forno|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|796|0.2|1
+Cebola cozida|Produtos hortícolas e derivados|Cebolas e similares|76|0|1.4
+Cebola crua|Produtos hortícolas e derivados|Cebolas e similares|86|0|1.3
+Cebola doce, crua|Produtos hortícolas e derivados|Cebolas e similares|106|0|1.1
+Cebola frita com óleo alimentar|Produtos hortícolas e derivados|Cebolas e similares|573|0|2.6
+Cebola roxa, crua|Produtos hortícolas e derivados|Cebolas e similares|180|0|2.7
+Cebolinho fresco|Produtos hortícolas e derivados|Ervas aromáticas|116|0|2.1
+Cenoura baby crua|Produtos hortícolas e derivados|Cenouras e similares|122|0|2.9
+Cenoura cozida|Produtos hortícolas e derivados|Cenouras e similares|97|0|3
+Cenoura crua|Produtos hortícolas e derivados|Cenouras e similares|106|0|2.6
+"Cereal de pequeno almoço à base de farelo de trigo (tipo ""All-Bran"")"|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1300|0|30
+"Cereal de pequeno almoço de trigo integral tipo ""Weetabix"""|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1540|0|8.5
+Cerefólio fresco|Produtos hortícolas e derivados|Ervas aromáticas|335|0|3.3
+Cereja (4 variedades)|Frutos e produtos derivados de frutos|Frutos de caroço|284|0|1.6
+Cereja desidratada|Frutos e produtos derivados de frutos|Frutos secados|1550|0|8.7
+Cereja, conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|510|0|1
+Cereja, cristalizada|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|1390|0|1.6
+Cerveja branca|Bebidas alcoólicas|Cerveja|123|0|0
+Cerveja preta|Bebidas alcoólicas|Cerveja|94|0|0
+Cerveja sem álcool|Bebidas alcoólicas|Cerveja|31|0|0
+Chá, infusão, preto|Café, cacau, chá e tisanas|Bebidas de chá|2|0|0
+Chá, infusão, verde|Café, cacau, chá e tisanas|Bebidas de chá|2|0|0
+Chambão de vitela cru|Carne e produtos cárneos|Carne de mamíferos|814|0.4|0
+Chamuça|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1440|1.5|1.7
+Cherne cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|521|0|0
+Cherne cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|552|0|0
+Cherne grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|643|0|0
+Chicharro cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|470|0|0
+Chicharro cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|442|0|0
+Chicharro grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|584|0|0
+Chicória crua|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|57|0|2.6
+Chispe de porco|Carne e produtos cárneos|Outros produtos do abate de mamiferos|1530|0|0
+Choco cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|336|0|0
+Choco grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|461|0|0
+Chocolate de leite|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|2300|0.2|1.3
+Chocolate em barra, culinária|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|2090|0|15
+Chocolate em pó|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|1970|0|7.3
+Chocolate negro (aproximadamente 50% cacau)|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|2210|0.1|7.2
+Chouriço de carne de porco, cru|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1970|0.2|0
+Chouriço de carne de porco, gordo, cru|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|2250|0.2|0
+Chouriço de carne de porco, magro, cozido sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1390|0.1|0
+Chouriço de carne de porco, magro, cru|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1690|0.1|0
+Chouriço de carne de porco, magro, grelhado sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1430|0.1|0
+Chouriço de sangue cozido sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1090|0.1|0
+Chouriço de sangue, cru|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1360|0.1|0
+Chuchu|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|80|0|1.7
+Chucrute|Produtos hortícolas e derivados|Hortícolas fermentados ou em conserva|61|0|1.1
+Clara de ovo de galinha, crua|Ovos e ovoprodutos|Ovoprodutos líquidos|198|0|0
+Clara de ovo de galinha, pasteurizada|Ovos e ovoprodutos|Ovoprodutos líquidos|196|0|0
+Clementina|Frutos e produtos derivados de frutos|Frutos cítricos|223|0|1.7
+Coco seco, ralado|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Derivados primários de frutos de casca rija e sementes semelhantes|2670|0|21.1
+Codorniz carne sem pele, crua |Carne e produtos cárneos|Carne de aves|502|0|0
+Codorniz com pele, crua|Carne e produtos cárneos|Carne de aves|710|0|0
+Codorniz com pele, estufada com azeite|Carne e produtos cárneos|Carne de aves|976|0|0.2
+Codorniz com pele, grelhada|Carne e produtos cárneos|Carne de aves|846|0|0
+Coelho à caçador|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|757|0|0.7
+Coelho cru|Carne e produtos cárneos|Carne de mamíferos|493|0|0
+Coelho em vinha de alhos|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|722|0|0.5
+Coelho estufado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|884|1.7|0.3
+Coelho estufado com azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|912|0|0.3
+Coelho estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|856|0|0.3
+Coentros crus|Produtos hortícolas e derivados|Ervas aromáticas|117|0|2.9
+Cogumelos crus|Produtos hortícolas e derivados|Fungos|76|0|2.3
+Cogumelos enlatados, escorridos|Produtos hortícolas e derivados|Vegetais em lata ou frasco|72|0|2.7
+Cogumelos fritos com óleo alimentar|Produtos hortícolas e derivados|Fungos|669|0|3
+Colorau|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1490|0|20.9
+Cominhos|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de sementes|1780|0|10.5
+Compota de ameixa|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|849|0|0.9
+Compota de ananás|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|895|0|0.8
+Compota de cereja|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1070|0|0.9
+Compota de damasco|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1020|0|0.9
+Compota de laranja|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1030|0|0.9
+Condimento de mostarda|Temperos, molhos e condimentos|Molhos salgados|662|0|1.7
+Coração de galinha cru|Carne e produtos cárneos|Outros produtos do abate de aves|621|0|0
+Coração de porco, cru|Carne e produtos cárneos|Outros produtos do abate de mamiferos|476|0|0
+Coração de porco, estufado com banha e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|805|0|0.4
+Coração de vaca, cozido|Carne e produtos cárneos|Outros produtos do abate de mamiferos|520|0.1|0
+Coração de vaca, cru|Carne e produtos cárneos|Outros produtos do abate de mamiferos|389|0.1|0
+Coração de vaca, estufado com banha e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|643|0.1|0.4
+Coração de vitela, cru|Carne e produtos cárneos|Outros produtos do abate de mamiferos|419|0.2|0
+Corvina cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|404|0|0
+Corvina crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|399|0|0
+Costeleta de cabrito crua|Carne e produtos cárneos|Carne de mamíferos|506|0.1|0
+Costeleta de cabrito grelhada|Carne e produtos cárneos|Carne de mamíferos|636|0.1|0
+Costeleta de carneiro, crua|Carne e produtos cárneos|Carne de mamíferos|631|0.3|0
+Costeleta de porco gorda crua|Carne e produtos cárneos|Carne de mamíferos|1470|0.1|0
+Costeleta de porco gorda grelhada|Carne e produtos cárneos|Carne de mamíferos|1270|0.1|0
+Costeleta de porco grelhada|Carne e produtos cárneos|Carne de mamíferos|881|0.1|0.8
+Costeleta de porco meio gorda crua|Carne e produtos cárneos|Carne de mamíferos|921|0.1|0
+Costeleta de porco meio gorda estufada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1150|3.9|0.2
+Costeleta de porco meio gorda estufada com azeite e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1160|0.1|0.2
+Costeleta de porco meio gorda estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1150|0.1|0.2
+Costeleta de porco meio gorda estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1130|0.1|0.2
+Costeleta de porco meio gorda estufada com óleo alimentar e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1160|0.1|0.2
+Costeleta de porco meio gorda estufada, sem molho|Carne e produtos cárneos|Carne de mamíferos|1180|0.1|0
+Costeleta de porco meio gorda frita panada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1420|0.1|0.4
+Costeleta de porco meio gorda grelhada|Carne e produtos cárneos|Carne de mamíferos|1090|0.1|0
+Costeleta de vitela crua|Carne e produtos cárneos|Carne de mamíferos|507|0.2|0
+Costeleta de vitela frita com margarina|Carne e produtos cárneos|Carne de mamíferos|764|0.2|0
+Costeleta de vitela frita panada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|622|0.2|0.5
+Costeleta de vitela frita, sem molho|Carne e produtos cárneos|Carne de mamíferos|668|0.2|0
+Costeleta de vitela grelhada|Carne e produtos cárneos|Carne de mamíferos|551|0.2|0
+Costeleta ou perna de borrego assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|973|0.2|0
+Costeleta ou perna de borrego assada com margarina|Carne e produtos cárneos|Carne de mamíferos|933|0.2|0
+Costeleta ou perna de borrego frita com margarina, sem molho|Carne e produtos cárneos|Carne de mamíferos|698|0.3|0
+Costeleta ou perna de borrego, assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|706|0.4|0
+Costeleta ou perna de borrego, cozida |Carne e produtos cárneos|Carne de mamíferos|661|0.3|0
+Costeleta ou perna de borrego, crua |Carne e produtos cárneos|Carne de mamíferos|520|0.2|0
+Costeleta ou perna de borrego, estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|763|0.2|0.6
+Costeleta ou perna de borrego, estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|730|0.2|0.6
+Costeleta ou perna de borrego, estufada sem molho|Carne e produtos cárneos|Carne de mamíferos|774|0.4|0
+Costeleta ou perna de borrego, grelhada|Carne e produtos cárneos|Carne de mamíferos|640|0.3|0
+Costeleta ou perna de carneiro magra frita com margarina, sem molho|Carne e produtos cárneos|Carne de mamíferos|731|0.4|0
+Couve-branca cozida|Produtos hortícolas e derivados|Couve de repolho|95|0|1.7
+Couve-branca crua|Produtos hortícolas e derivados|Couve de repolho|117|0|2.4
+Couve-de-Bruxelas cozida|Produtos hortícolas e derivados|Couve de repolho|178|0|2.6
+Couve-de-Bruxelas crua|Produtos hortícolas e derivados|Couve de repolho|210|0|3.8
+Couve-flor cozida|Produtos hortícolas e derivados|Couve flor e similares|88|0|1.8
+Couve-flor crua|Produtos hortícolas e derivados|Couve flor e similares|142|0|1.9
+Couve-galega cozida|Produtos hortícolas e derivados|Couve de folhas|121|0|2.7
+Couve-galega crua|Produtos hortícolas e derivados|Couve de folhas|133|0|3.1
+Couve-lombarda cozida|Produtos hortícolas e derivados|Couve de repolho|92|0|2.9
+Couve-lombarda crua|Produtos hortícolas e derivados|Couve de repolho|109|0|3.1
+Couve-portuguesa cozida|Produtos hortícolas e derivados|Couve de folhas|112|0|2.4
+Couve-portuguesa crua|Produtos hortícolas e derivados|Couve de folhas|131|0|2.4
+Couve-roxa crua|Produtos hortícolas e derivados|Couve de repolho|127|0|3.3
+Cozido à portuguesa|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|500|0.8|2.5
+Cozido à portuguesa com grão|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1080|0.2|4.1
+Cravinho|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de rebentos|1800|0|9.6
+Creme culinário|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2180|0|0
+Creme culinário líquido, 65% gordura, com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2420|0.1|0
+Creme de camarão|Pratos compostos|Sopas (prontas a comer)|165|0|0.3
+Creme de camarão com natas|Pratos compostos|Sopas (prontas a comer)|212|0.1|0.4
+Creme de ervilhas|Pratos compostos|Sopas (prontas a comer)|178|0|1.5
+Creme para barrar de cacau e avelãs (8 marcas)|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|2270|2|1.2
+Creme vegetal culinário, 75% gordura, sem sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2780|0.2|0
+Creme vegetal para barrar  72% gordura, 33% ácidos gordos polinsaturados|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2680|0.6|0
+Creme vegetal para barrar 35% gordura, com fitosteróis|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|1350|0.5|0
+Creme vegetal para barrar 37% gordura|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|1410|0.4|0
+Creme vegetal para barrar 58% gordura, com cálcio|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2160|0.7|0
+Creme vegetal para barrar 70% gordura, 53% ácidos gordos monoinsaturados|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2600|0|0
+Creme vegetal para barrar 70% gordura, com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2600|0.4|0
+Croissant|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1740|1.8|2.6
+Croquete|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1320|0.3|0.9
+Croquete de carne de vaca meio-gorda|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1070|0.2|5.8
+Cubo de carne de galinha para caldo|Temperos, molhos e condimentos|Cubos de caldo ou granulado (base de caldo)|985|0.1|0
+Cubo de carne de vaca para caldo|Temperos, molhos e condimentos|Cubos de caldo ou granulado (base de caldo)|769|0.4|0
+Curgete crua|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|80|0|1
+Curgete frita com óleo alimentar|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|265|0|1.3
+Damasco|Frutos e produtos derivados de frutos|Frutos de caroço|203|0|2.1
+Damasco seco|Frutos e produtos derivados de frutos|Frutos secados|1020|0|19
+Damasco, conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|690|0|1.2
+Dióspiro|Frutos e produtos derivados de frutos|Frutos diversos com casca comestível|274|0|1.5
+Dióspiro desidratado|Frutos e produtos derivados de frutos|Frutos secados|1490|0|8.2
+Doce de cereja|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1110|0|0.7
+Doce de damasco|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|992|0|0.9
+Doce de framboesa|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1030|0|1
+Doce de ginja|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1120|0|0.9
+Doce de maçã|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1010|0|0.9
+Doce de morango|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1040|0|1
+Doce de pêssego|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|887|0|1
+Donut|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1670|1.1|3
+Donut recheado com doce de fruta|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1460|0.8|2.5
+Dourada cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|816|0|0
+Dourada crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|698|0|0
+Dourada grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|745|0|0
+Éclair de chocolate|Cereais e produtos à base de cereais|Pastelaria com massa choux|1570|1.1|0.5
+Empada|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1560|1.3|1.3
+Empadão de atum|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|973|0.4|0.9
+Empadão de bacalhau|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|495|0|0.9
+Empadão de carne com manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|559|0.2|1.1
+Empadão de carne com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|559|0.2|1.1
+Empadão de carne guisada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|696|0.4|0.9
+Empadão de pescada e camarão|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|513|0|1.1
+Endívia crua|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|80|0|1.8
+Enguia crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1250|0|0
+Enguia frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1110|0|0.1
+Entrecosto de porco cozido|Carne e produtos cárneos|Carne de mamíferos|983|0.1|0
+Entrecosto de porco cru|Carne e produtos cárneos|Carne de mamíferos|792|0.1|0
+Entrecosto de porco estufado com azeite e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1020|0.1|0.2
+Entrecosto de porco estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1010|0.1|0.2
+Entrecosto de porco estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|995|0.1|0.2
+Entrecosto de porco estufado com óleo alimentar e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1020|0.1|0.2
+Entrecosto de porco estufado, sem molho|Carne e produtos cárneos|Carne de mamíferos|1020|0.1|0
+Entrecosto de porco grelhado|Carne e produtos cárneos|Carne de mamíferos|1010|0.1|0
+Ervilhas estufadas|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|470|0.2|3.9
+Ervilhas secas cozidas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|481|0|5.1
+Ervilhas secas cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1390|0|15
+Ervilhas, grão, congeladas cozidas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|300|0|7.3
+Ervilhas, grão, congeladas cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|284|0|7
+Ervilhas, grão, frescas cozidas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|304|0|4.8
+Ervilhas, grão, frescas cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|319|0|4.7
+Ervilhas, vagens cozidas|Produtos hortícolas e derivados|Ervilhas (com vagem) e similares-|126|0|1.4
+Ervilhas, vagens cruas|Produtos hortícolas e derivados|Ervilhas (com vagem) e similares-|138|0|1.5
+Espadarte cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|410|0|0
+Espadarte grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|488|0|0
+Espargos cozidos|Produtos hortícolas e derivados|Espargos e similares|84|0|1.2
+Espargos crus|Produtos hortícolas e derivados|Espargos e similares|94|0|1.5
+Esparguete cozido|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|430|0|1.5
+Esparguete cru|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|1530|0|5.1
+Esparguete estufado com cenoura e azeite|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|509|0|1.8
+Esparguete estufado com cenoura e margarina|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|483|0|1.8
+Espetada de porco grelhada|Carne e produtos cárneos|Carne de mamíferos|1180|0.1|1
+Espetada de vaca grelhada|Carne e produtos cárneos|Carne de mamíferos|889|0.6|0.3
+Espinafres crus|Produtos hortícolas e derivados|Folhas do tipo espinafre|112|0|2.6
+Estragão fresco|Produtos hortícolas e derivados|Ervas aromáticas|229|0|2.9
+Estragão seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1530|0|18.1
+Faneca crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|347|0|0
+Farelo de trigo|Cereais e produtos à base de cereais|Farelo de cereais|1220|0|40.2
+Farinha de alfarroba|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|1560|0|5
+Farinha de aveia|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1530|0|5.7
+Farinha de centeio|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1570|0|9.4
+Farinha de centeio tipo 70|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1540|0|7
+Farinha de centeio tipo 85|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1590|0|11.7
+Farinha de cevada|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1400|0|7.6
+Farinha de espelta|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1430|0|7.4
+Farinha de milho tipo 70|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1520|0|2.6
+Farinha de pau (mandioca)|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Produtos secos de raízes e tubérculos amiláceos|1490|0|1.6
+Farinha de trigo (valor médio tipo 150 e tipo 55)|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1480|0|3.3
+Farinha de trigo integral|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1430|0|8.6
+Farinha de trigo tipo 150|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1490|0|3.7
+Farinha de trigo tipo 55|Cereais e produtos à base de cereais|Cereais e cereais em farinha|1460|0|2.9
+"Farinha láctea 5 frutos tipo ""Cerelac"" (com farinha de trigo)"|Produtos alimentares para a população jovem|Cereais, com adição de um alimento de alto teor de proteico, que têm de ser reconstituído com água ou outro líquido livre de proteínas|1720|0|3.6
+"Farinha láctea maçãs tipo ""Cerelac"" (com farinha de trigo)"|Produtos alimentares para a população jovem|Cereais, com adição de um alimento de alto teor de proteico, que têm de ser reconstituído com água ou outro líquido livre de proteínas|1740|0|3.7
+"Farinha láctea tipo ""Cerelac"" (com farinha de trigo)"|Produtos alimentares para a população jovem|Cereais, com adição de um alimento de alto teor de proteico, que têm de ser reconstituído com água ou outro líquido livre de proteínas|1760|0|1.6
+Farinheira cozida sem adição de sal|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1680|0.1|1.3
+Farinheira crua|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|2060|0.1|1.2
+Favada à portuguesa|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|542|0|5.6
+Favas frescas cozidas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|305|0|5.8
+Favas frescas cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|338|0|6.1
+Favas secas cozidas (demolhadas)|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|378|0|5
+Favas secas cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1270|0|27.6
+Feijão branco cozido (demolhado)|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|433|0|6.7
+Feijão branco, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1300|0|22.9
+Feijão catarino, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1280|0|14
+Feijão encarnado, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1310|0|14
+Feijão frade, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1430|0|9.4
+Feijão frade, demolhado, cozido|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|521|0|4.7
+Feijão manteiga cozido (demolhado)|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|449|0|7
+Feijão manteiga, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1320|0|22.9
+Feijão preto, cru, seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1340|0|14
+Feijão-verde fresco cozido|Produtos hortícolas e derivados|Feijões (com vagem) e similares-|125|0|3
+Feijão-verde fresco cru|Produtos hortícolas e derivados|Feijões (com vagem) e similares-|132|0|3
+Feijoa (polpa)|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|221|0|2.1
+Feijoada com carne de porco|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|784|0|6.8
+Feijoada com carne de porco e de vaca|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|797|0.1|6.8
+Feijoada com enchidos e ovos|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|998|0|5.8
+Fermento em pó|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Agentes levedantes|665|0|0
+Fermento fresco de padeiro|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Microrganismos vivos para produção de alimentos|328|0|7.3
+Fermento seco de padeiro|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Microrganismos vivos para produção de alimentos|956|0|19.7
+Fiambre de aves|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|351|0|1.6
+Fiambre de porco|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|466|0|1.9
+Fiambre, pá|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|467|0|2.3
+Fiambre, peito de frango|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|344|0|1.9
+Fiambre, peito de peru|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|359|0|1.2
+Fiambre, perna|Carne e produtos cárneos|Carne cozinhada curada (ou temperada)|464|0|1.4
+Fígado de galinha|Carne e produtos cárneos|Fígado de aves|386|0|0
+Fígado de porco, cru|Carne e produtos cárneos|Fígado de mamiferos|540|0|0
+Fígado de porco, frito com margarina e banha|Carne e produtos cárneos|Fígado de mamiferos|879|0|0
+Fígado de porco, frito, sem molho|Carne e produtos cárneos|Fígado de mamiferos|754|0|0
+Fígado de porco, grelhado|Carne e produtos cárneos|Fígado de mamiferos|680|0|0
+Fígado de vaca, cru|Carne e produtos cárneos|Fígado de mamiferos|554|0.2|0
+Fígado de vaca, frito, sem molho|Carne e produtos cárneos|Fígado de mamiferos|718|0.2|0
+Fígado de vitela, cru|Carne e produtos cárneos|Fígado de mamiferos|500|0.2|0
+Fígado de vitela, frito com banha e manteiga|Carne e produtos cárneos|Fígado de mamiferos|839|0.4|0
+Fígado de vitela, frito, sem molho|Carne e produtos cárneos|Fígado de mamiferos|751|0.4|0
+Fígado de vitela, grelhado|Carne e produtos cárneos|Fígado de mamiferos|643|0.2|0
+Figo (5 variedades)|Frutos e produtos derivados de frutos|Frutos diversos com casca comestível|332|0|2.3
+Figo cristalizado|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|1250|0|2.3
+Figo seco|Frutos e produtos derivados de frutos|Frutos secados|1140|0|11
+Filetes de bacalhau fritos|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|811|0|0.2
+Fisális|Produtos hortícolas e derivados|Solanaceas|287|0|4.2
+Flocos de arroz|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1610|0.2|2.1
+Flocos de aveia|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1550|0|6.7
+Flocos de centeio|Cereais e produtos à base de cereais|Cereais de pequeno almoço, simples|1490|0|5
+"Flocos de cereais e frutos secos tipo ""Muesli"""|Cereais e produtos à base de cereais|Muesli e misturas de cereais de pequeno almoço similares|1640|0|6.8
+Flocos de cevada|Cereais e produtos à base de cereais|Cereais de pequeno almoço, simples|1370|0|7.6
+"Flocos de milho tipo ""Corn Flakes"""|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1580|0.1|3.9
+Flocos de trigo|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1580|0|9.3
+"Flocos de trigo com figos tipo ""Nestum"""|Produtos alimentares para a população jovem|Cereais simples que devem ser reconstituídos com leite ou outros líquidos nutritivos apropriados|1570|0|7.7
+"Flocos de trigo com mel tipo ""Nestum"""|Produtos alimentares para a população jovem|Cereais simples que devem ser reconstituídos com leite ou outros líquidos nutritivos apropriados|1630|0|2.4
+Flocos de trigo e arroz enriquecidos com vitaminas, cálcio e ferro|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1570|0|6.5
+"Flocos de trigo integral tipo ""All-Bran Flakes"""|Cereais e produtos à base de cereais|Cereais de pequeno almoço processados e misturados|1470|0|17.3
+Flor de sal|Temperos, molhos e condimentos|Sal|0|0|0
+Folhas de rabanete cruas|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|165|0|2.6
+Framboesa|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|203|0|6.7
+Framboesa desidratada|Frutos e produtos derivados de frutos|Frutos secados|1230|0|40.5
+Francesinha, com molho|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1040|0.1|0.4
+Frango (1/4) peito e asa com pele, cozidos|Carne e produtos cárneos|Carne de aves|844|0|0
+Frango (1/4) peito e asa com pele, estufados com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|849|0.1|0.7
+Frango (1/4) peito e asa com pele, estufados com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|837|0.1|0.7
+Frango (1/4) peito e asa com pele, estufados sem molho|Carne e produtos cárneos|Carne de aves|933|0.1|0
+Frango (1/4) peito e asa com pele, grelhados|Carne e produtos cárneos|Carne de aves|984|0.1|0
+Frango (1/4) perna com costa e pele, assada sem molho|Carne e produtos cárneos|Carne de aves|964|0.1|0
+Frango (1/4) perna com costa e pele, cozida|Carne e produtos cárneos|Carne de aves|826|0.1|0
+Frango (1/4) perna com costa e pele, estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|846|0.1|0.7
+Frango (1/4) perna com costa e pele, estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|835|0.1|0.7
+Frango (1/4) perna com costa e pele, estufada sem molho|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|898|0|0
+Frango (1/4), peito e asa com pele, crus|Carne e produtos cárneos|Carne de aves|817|0.1|0
+Frango (1/4), perna com costa e pele, crua|Carne e produtos cárneos|Carne de aves|814|0.1|0
+Frango (1/4), perna com costa e pele, grelhada|Carne e produtos cárneos|Carne de aves|964|0.1|0
+Frango inteiro com pele, assado sem molho|Carne e produtos cárneos|Carne de aves|998|0.1|0
+Frango inteiro com pele, cozido|Carne e produtos cárneos|Carne de aves|854|0|0
+Frango inteiro com pele, cru|Carne e produtos cárneos|Carne de aves|836|0.1|0
+Frango inteiro com pele, estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|931|0.1|0.7
+Frango inteiro com pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|920|0.1|0.7
+Frango inteiro com pele, estufado sem molho|Carne e produtos cárneos|Carne de aves|974|0.1|0
+Frango inteiro com pele, grelhado|Carne e produtos cárneos|Carne de aves|998|0.1|0
+Frango inteiro sem pele, cozido|Carne e produtos cárneos|Carne de aves|713|0|0
+Frango inteiro sem pele, cru|Carne e produtos cárneos|Carne de aves|463|0|0
+Frango inteiro sem pele, estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|543|0|0.7
+Frango inteiro sem pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|532|0|0.7
+Frango inteiro sem pele, estufado sem molho|Carne e produtos cárneos|Carne de aves|779|0|0
+Frango inteiro sem pele, grelhado|Carne e produtos cárneos|Carne de aves|708|0|0
+Frango, pele crua|Carne e produtos cárneos|Carne de aves|1950|0.2|0
+Funcho fresco|Produtos hortícolas e derivados|Ervas aromáticas|133|0|3.3
+Galinha de angola com pele, crua|Carne e produtos cárneos|Carne de aves|636|0.1|0
+Gamba crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Camarões e gambas|373|0|0
+Garoupa cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|428|0|0
+Garoupa crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|400|0|0
+Garoupa grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|511|0|0
+Gelado caseiro com bolachas e natas|Leite e produtos lácteos|Gelados de leite e similares|1500|0.6|0.6
+Gelado caseiro com palitos la Reine|Leite e produtos lácteos|Gelados de leite e similares|1100|0.1|2
+Gelado de água (sorvete)|Açúcar e similares, confeitaria e sobremesas doces à base de água|Sorvetes à base de água|561|0|0
+Gelado de leite|Leite e produtos lácteos|Gelados de leite e similares|833|0.4|0
+Gelatina desidratada (pó ou folha)|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Gelatina|1480|0|0
+Gelatina preparada com ananás em conserva|Açúcar e similares, confeitaria e sobremesas doces à base de água|Sobremesas de colher à base de água|410|0|0.4
+Gelatina preparada com laranja e sumo de laranja|Açúcar e similares, confeitaria e sobremesas doces à base de água|Sobremesas de colher à base de água|355|0|0.7
+Geleia de casca de laranja|Frutos e produtos derivados de frutos|Frutos / Vegetais, cremes e similares|1170|0|0.7
+Gema de ovo de galinha, crua|Ovos e ovoprodutos|Ovoprodutos líquidos|1420|0.1|0
+Gema de ovo de galinha, pasteurizada|Ovos e ovoprodutos|Ovoprodutos líquidos|1220|0.1|0
+Gengibre fresco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiaria de de raízes e tubérculos|345|0|2
+Gérmen de trigo|Cereais e produtos à base de cereais|Germe de cereais|1640|0|12.3
+Gin - Rum- Whisky|Bebidas alcoólicas|Bebidas espirituosas não açucaradas|919|0|0
+Ginja|Frutos e produtos derivados de frutos|Frutos de caroço|240|0|1.6
+Goiaba crua, polpa|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|169|0|5.3
+Goraz assado com cebola, tomate, azeite e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|490|0|0.5
+Goraz cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|456|0|0
+Goraz cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|420|0|0
+Goraz grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|499|0|0
+Goraz no forno|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|462|0|0.3
+Grão-de-bico cozido (demolhado)|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|545|0|5.1
+Grão-de-bico cru|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1490|0|13.5
+Grelos de couve cozidos|Produtos hortícolas e derivados|Brócolos e similares|91|0|2.3
+Grelos de couve crus|Produtos hortícolas e derivados|Brócolos e similares|119|0|2.6
+Grelos de nabo cozidos|Produtos hortícolas e derivados|Brócolos e similares|85|0|2.2
+Grelos de nabo crus|Produtos hortícolas e derivados|Brócolos e similares|119|0|2.6
+Gressino|Cereais e produtos à base de cereais|"""Bolachas e """"Grissinos"""""""|1670|0|3.5
+Groselha|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|219|0|8.2
+Hambúrguer de feijão manteiga frito com azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|708|0|4.9
+Hambúrguer de feijão manteiga frito com óleo de milho|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|708|0.1|4.9
+Hambúrguer de peru, frito|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|238|0|1.4
+Hambúrguer de porco, frito, sem molho|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1100|0.1|0
+Hambúrguer de porco, grelhado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1090|0.1|0
+Hambúrguer de vaca, cru|Carne e produtos cárneos|Carne de mamíferos|595|0.3|0
+Hambúrguer de vaca, frito |Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|862|0.6|0.8
+Hambúrguer de vaca, grelhado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|768|0.4|0
+Hortelã fresca|Produtos hortícolas e derivados|Ervas aromáticas|212|0|3.9
+Imperador assado com cebola, tomate, azeite e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|393|0|0.5
+Imperador cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|357|0|0
+Imperador cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|338|0|0
+Imperador grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|410|0|0
+Inhame cru |Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Raízes e tubérculos de vegetais tropicais|484|0|1.3
+Iogurte gordo, aromatizado, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|349|0.1|0
+Iogurte gordo, com polpa e/ou pedaços de fruta e cereais açucarado|Leite e produtos lácteos|Produtos de leite fermentados|478|0.1|0.8
+Iogurte gordo, com polpa e/ou pedaços de fruta, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|403|0.1|0
+Iogurte grego com fruta açucarado|Leite e produtos lácteos|Produtos de leite fermentados|475|0.1|0.8
+Iogurte grego magro natural |Leite e produtos lácteos|Produtos de leite fermentados|236|0.1|0
+Iogurte grego natural|Leite e produtos lácteos|Produtos de leite fermentados|354|0.2|0
+Iogurte líquido magro, aromatizado, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|263|0|0
+Iogurte líquido meio gordo, aromatizado, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|297|0.1|0
+Iogurte líquido meio gordo, natural, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|295|0.1|0
+Iogurte magro, aromatizado, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|294|0|0
+Iogurte magro, com cereais e edulcorantes|Leite e produtos lácteos|Produtos de leite fermentados|210|0|1
+Iogurte magro, natural |Leite e produtos lácteos|Produtos de leite fermentados|177|0|0
+Iogurte magro, natural, com edulcorantes |Leite e produtos lácteos|Produtos de leite fermentados|202|0|0
+Iogurte meio gordo, aromatizado, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|333|0.1|0
+Iogurte meio gordo, com polpa e/ou pedaços de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|390|0.1|0
+Iogurte meio gordo, natural|Leite e produtos lácteos|Produtos de leite fermentados|228|0.1|0
+Iogurte meio gordo, natural, açucarado |Leite e produtos lácteos|Produtos de leite fermentados|386|0.1|0
+Iogurte sem lactose enriquecido em proteína, magro, aromatizado, com pedaços e/ou polpa de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|323|0|0
+Iogurte sem lactose líquido, magro, aromatizado, com polpa de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|332|0|0
+Iogurte sem lactose líquido, magro, aromatizado, com polpa de fruta, com edulcorantes|Leite e produtos lácteos|Produtos de leite fermentados|145|0|0.1
+Iogurte sem lactose líquido, meio gordo, aromatizado, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|302|0.1|0
+Iogurte sem lactose líquido, meio gordo, aromatizado, com polpa de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|308|0.1|0
+Iogurte sem lactose líquido, meio gordo, natural, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|296|0.1|0
+Iogurte sem lactose magro, aromatizado, com pedaços e/ou polpa de fruta, com edulcorantes|Leite e produtos lácteos|Produtos de leite fermentados|176|0|0.4
+Iogurte sem lactose magro, natural|Leite e produtos lácteos|Produtos de leite fermentados|175|0|0
+Iogurte sem lactose meio gordo, aromatizado, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|322|0.1|0
+Iogurte sem lactose meio gordo, aromatizado, com frutos secos e cereais, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|414|0.1|0.1
+Iogurte sem lactose meio gordo, aromatizado, com pedaços e/ou polpa de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|350|0.1|0.2
+Iogurte sem lactose meio gordo, natural|Leite e produtos lácteos|Produtos de leite fermentados|202|0.1|0
+Iogurte sem lactose meio gordo, natural, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|330|0.1|0
+Jarrete de porco|Carne e produtos cárneos|Outros produtos do abate de mamiferos|587|0|0
+Javali cru|Carne e produtos cárneos|Carne de mamíferos|457|0|0
+Jesuíta|Cereais e produtos à base de cereais|Pastelaria à base de massa laminada|2160|1.3|2.5
+Lagosta cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Lagostas, lagostas espinhosas da rocha|383|0|0
+Lagosta crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Lagostas, lagostas espinhosas da rocha|336|0|0
+Lagostim cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Lagostas, lagostas espinhosas da rocha|382|0|0
+Lagostim cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Lagostas, lagostas espinhosas da rocha|377|0|0
+Lampreia crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1300|0|0
+Lapas cruas|Peixes, mariscos, anfíbios, répteis e invertebrados|Abalones, búzios, conchas|280|0|0
+Laranja (3 variedades)|Frutos e produtos derivados de frutos|Frutos cítricos|201|0|1.8
+Lasanha à bolonhesa|Pratos compostos|Pratos à base de massas alimentícias e arroz (ou outro cereal)|763|0.3|0.7
+Lebre crua|Carne e produtos cárneos|Carne de mamíferos|478|0|0
+Leite condensado|Leite e produtos lácteos|Leite e produtos lácteos concentrados|1420|0.3|0
+Leite creme|Leite e produtos lácteos|Sobremesas de colher à base de leite|683|0.1|0
+Leite de cabra cru|Leite e produtos lácteos|Leite|291|0.1|0
+Leite de coco, enlatado|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Extrato líquido de origem vegetal|762|0|0
+Leite de ovelha cru|Leite e produtos lácteos|Leite|388|0.3|0
+Leite evaporado|Leite e produtos lácteos|Leite e produtos lácteos concentrados|567|0.3|0
+Leite fermentado (Bifidus) gordo, natural|Leite e produtos lácteos|Produtos de leite fermentados|282|0.1|0
+Leite fermentado (Bifidus) sem lactose enriquecido com fibra, magro, aromatizado, com pedaços e/ou polpa de fruta, com sementes e/ou cereais, com frutos secos e/ou de casca rija, com edulcorantes |Leite e produtos lácteos|Produtos de leite fermentados|241|0|1.6
+Leite fermentado (Bifidus) sem lactose líquido, meio gordo, aromatizado, com pedaços e/ou polpa de fruta, açucarado|Leite e produtos lácteos|Produtos de leite fermentados|298|0.1|0
+Leite fermentado (Bifidus) sem lactose magro, natural, com edulcorantes|Leite e produtos lácteos|Produtos de leite fermentados|217|0|0
+Leite fermentado (Bifidus) sem lactose, gordo, natural|Leite e produtos lácteos|Produtos de leite fermentados|294|0.1|0
+Leite fermentado (Bifidus) sem lactose, magro, aromatizado, com pedaços e/ou polpa de fruta e/ou hortícolas, açucarado, com edulcorantes|Leite e produtos lácteos|Produtos de leite fermentados|243|0|0
+Leite gordo especial, pasteurizado |Leite e produtos lácteos|Leite|260|0.1|0
+Leite gordo sem lactose, enriquecido com vitaminas A, D, E e B9 (ácido fólico), UHT|Leite e produtos lácteos|Leite|258|0.1|0
+Leite gordo, pasteurizado|Leite e produtos lácteos|Leite|260|0.1|0
+Leite gordo, pó|Leite e produtos lácteos|Leite e produtos lácteos em pó|2070|0.9|0
+Leite gordo, UHT|Leite e produtos lácteos|Leite|260|0.1|0
+Leite humano|Leite e produtos lácteos|Leite|277|0|0
+Leite humano, colostro|Leite e produtos lácteos|Leite|250|0|0
+Leite humano, transição|Leite e produtos lácteos|Leite|276|0|0
+Leite magro de pastagem, UHT |Leite e produtos lácteos|Leite|139|0|0
+Leite magro sem lactose, UHT|Leite e produtos lácteos|Leite|152|0|0
+Leite magro, pó|Leite e produtos lácteos|Leite e produtos lácteos em pó|1530|0|0
+Leite magro, UHT|Leite e produtos lácteos|Leite|149|0|0
+Leite meio gordo aromatizado, UHT |Leite e produtos lácteos|Leite|252|0.1|0
+Leite meio gordo de pastagem, UHT|Leite e produtos lácteos|Leite|192|0.1|0
+Leite meio gordo sem lactose, UHT|Leite e produtos lácteos|Leite|202|0.1|0
+Leite meio gordo, pó|Leite e produtos lácteos|Leite e produtos lácteos em pó|1800|0.5|0
+Leite meio gordo, UHT|Leite e produtos lácteos|Leite|199|0.1|0
+Lentilhas secas cozidas (demolhadas)|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|485|0|4.4
+Lentilhas vermelhas, secas, cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1380|0|17.4
+Lentilhas, secas, cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1360|0|11.8
+Lichia fresca|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, pequenos|294|0|1.3
+Licor beneditino|Bebidas alcoólicas|Licores|1470|0|0
+Licor de anis|Bebidas alcoólicas|Licores|1610|0|0
+Licor de ginja|Bebidas alcoólicas|Licores|998|0|0
+Licor simples|Bebidas alcoólicas|Licores|1230|0|0
+Lima|Frutos e produtos derivados de frutos|Frutos cítricos|132|0|2.8
+Limão|Frutos e produtos derivados de frutos|Frutos cítricos|130|0|2.1
+Língua de porco crua|Carne e produtos cárneos|Outros produtos do abate de mamiferos|914|0.7|0
+Língua de vaca, crua|Carne e produtos cárneos|Outros produtos do abate de mamiferos|825|0.7|0
+Língua de vaca, estufada, sem molho|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1110|0.9|0
+Linguado cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|349|0|0
+Linguado frito|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|689|0|0.1
+Linguado grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|400|0|0
+Linguiça|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1810|0.1|0
+Lombo de porco assado|Carne e produtos cárneos|Carne de mamíferos|921|2.8|0
+Lombo de porco assado com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|916|0|0
+Lombo de porco assado com margarina|Carne e produtos cárneos|Carne de mamíferos|872|0.1|0
+Lombo de porco assado com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|916|0|0
+Lombo de porco assado, sem molho|Carne e produtos cárneos|Carne de mamíferos|882|0|0
+Lombo de porco cru|Carne e produtos cárneos|Carne de mamíferos|551|0|0
+Lombo de porco frito|Carne e produtos cárneos|Carne de mamíferos|763|0.1|0
+Lombo de porco frito com manteiga|Carne e produtos cárneos|Carne de mamíferos|756|0.2|0
+Lombo de porco frito com margarina|Carne e produtos cárneos|Carne de mamíferos|771|0|0
+Lombo de porco frito panado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1040|0|0.4
+Lombo de porco grelhado|Carne e produtos cárneos|Carne de mamíferos|794|0|0
+Lombo de vaca magro assado com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|856|0.2|0
+Lombo de vaca magro assado com azeite, manteiga e óleo alimentar|Carne e produtos cárneos|Carne de mamíferos|867|0.3|0
+Lombo de vaca magro assado com margarina|Carne e produtos cárneos|Carne de mamíferos|830|0.3|0
+Lombo de vaca magro assado com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|856|0.3|0
+Lombo de vaca magro assado, sem molho|Carne e produtos cárneos|Carne de mamíferos|722|0.3|0
+Lombo de vaca magro cru|Carne e produtos cárneos|Carne de mamíferos|479|0.2|0
+Lombo de vaca magro no forno, com tomate, cebola, cenoura e alho|Carne e produtos cárneos|Carne de mamíferos|534|0.1|1.1
+Lombo de vitela assado com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|936|0.5|0
+Lombo de vitela assado com azeite, margarina e óleo alimentar|Carne e produtos cárneos|Carne de mamíferos|936|0.5|0
+Lombo de vitela assado com margarina e óleo alimentar|Carne e produtos cárneos|Carne de mamíferos|936|0.5|0
+Lombo de vitela assado, sem molho|Carne e produtos cárneos|Carne de mamíferos|634|0.5|0
+Lombo de vitela cru|Carne e produtos cárneos|Carne de mamíferos|620|0.4|0
+Lombo de vitela frito com margarina|Carne e produtos cárneos|Carne de mamíferos|906|0.5|0
+Lombo de vitela frito, sem molho|Carne e produtos cárneos|Carne de mamíferos|816|0.4|0
+Lombo de vitela grelhado|Carne e produtos cárneos|Carne de mamíferos|632|0.3|0
+Lombo ou pá de cavalo assado com azeite e manteiga|Carne e produtos cárneos|Carne de mamíferos|701|0.2|0
+Lombo ou pá de cavalo assado com margarina|Carne e produtos cárneos|Carne de mamíferos|675|0.1|0
+Lombo ou pá de cavalo assado, sem molho|Carne e produtos cárneos|Carne de mamíferos|571|0.1|0
+Lombo ou pá de cavalo cru|Carne e produtos cárneos|Carne de mamíferos|418|0.1|0
+Lombo ou pá de cavalo frito com manteiga|Carne e produtos cárneos|Carne de mamíferos|663|0.3|0
+Lombo ou pá de cavalo frito com margarina|Carne e produtos cárneos|Carne de mamíferos|656|0.1|0
+Lula crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|302|0|0
+Lula estufada com cebola, tomate e azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|566|0|1.2
+Lula grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|612|0|0
+Maçã (média com e sem casca)|Frutos e produtos derivados de frutos|Frutos pomáceos|262|0|2
+Maçã assada com açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|448|0|2.2
+Maçã assada sem açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|315|0|2.6
+Maçã com casca|Frutos e produtos derivados de frutos|Frutos pomáceos|269|0|2.1
+Maçã cozida com açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|325|0|1.4
+Maçã cozida sem açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|215|0|1.6
+Maçã desidratada|Frutos e produtos derivados de frutos|Frutos secados|1500|0|11.4
+Maçã seca|Frutos e produtos derivados de frutos|Frutos secados|1090|0|9.5
+Maçã sem casca|Frutos e produtos derivados de frutos|Frutos pomáceos|256|0|1.9
+Madalena|Cereais e produtos à base de cereais|Bolos|1860|0.1|0.7
+Maionese caseira, com ovo e azeite|Temperos, molhos e condimentos|Molhos salgados|2710|0|0
+Maionese caseira, com ovo e óleo de soja|Temperos, molhos e condimentos|Molhos salgados|2650|0.4|0
+Malagueta vermelha fresca|Produtos hortícolas e derivados|Solanaceas|131|0|2
+Mandioca crua|Raízes amiláceas ou tubérculos e seus produtos, plantas sacarinas|Raízes e tubérculos de vegetais tropicais|615|0|1.8
+Manga|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|250|0|2.9
+Manga desidratada|Frutos e produtos derivados de frutos|Frutos secados|1440|0|16.7
+Manjericão fresco|Produtos hortícolas e derivados|Ervas aromáticas|200|0|3.9
+Manjericão seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1010|0|37.7
+Manjerona seca|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1340|0|18.1
+Manteiga com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Manteiga|3040|3.3|0
+Manteiga sem sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Manteiga|3080|3.3|0
+Maracujá|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, pequenos|221|0|3.3
+Margarina|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|3040|2.4|0
+Margarina 3/4, de girassol|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2150|1.4|0
+Margarina culinária para folhados, com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Mistura de óleos e gorduras|3170|3.6|0
+Margarina industrial para pastelaria, com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Mistura de óleos e gorduras|2990|3.6|0
+Margarina vegetal culinária, 80% gordura, com sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2970|0|0
+Margarina vegetal culinária, com alho e sal|Óleos e gorduras de origem animal e vegetal e seus derivados|Margarinas e similares|2850|0|0.7
+Marmelada|Açúcar e similares, confeitaria e sobremesas doces à base de água|Barras doces e outras massas doces|1200|0|2.2
+Marmelo|Frutos e produtos derivados de frutos|Frutos pomáceos|223|0|6
+Maruca cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|308|0|0
+Maruca crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|296|0|0
+Massa com ovo cozida|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|301|0|0.6
+Massa com ovo crua|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|1520|0|3
+Massa de pimentão|Temperos, molhos e condimentos|Molhos salgados|182|0|3.3
+Massa folhada, congelada|Cereais e produtos à base de cereais|Massas cruas e pré-preparadas|1650|0|1.4
+Massa miúda crua|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|1510|0|5.1
+Massa para lasanha cozida|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|486|0|1
+Massa para lasanha crua|Cereais e produtos à base de cereais|Massas alimentícias e produtos similares|1520|0|3.1
+Massa para pizza|Cereais e produtos à base de cereais|Massas cruas e pré-preparadas|1220|0|2.1
+Massa quebrada para quiche|Cereais e produtos à base de cereais|Massas cruas e pré-preparadas|2080|0.6|2
+Meia-desfeita de bacalhau|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|657|0|4.2
+Mel|Açúcar e similares, confeitaria e sobremesas doces à base de água|Mel|1330|0|0
+Mel de cana|Açúcar e similares, confeitaria e sobremesas doces à base de água|Xaropes (melaços e outros xaropes)|1320|0|0
+Melaço|Açúcar e similares, confeitaria e sobremesas doces à base de água|Xaropes (melaços e outros xaropes)|1140|0|0
+Melancia|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|110|0|0.3
+Melão (3 variedades)|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|125|0|0.9
+Meloa|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|98|0|0.9
+Merengue|Cereais e produtos à base de cereais|Pastelaria diversa|1500|0|0
+Mexilhão cozido sem sal|Peixes, mariscos, anfíbios, répteis e invertebrados|Mexilhões|411|0|0
+Mexilhão cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Mexilhões|295|0|0
+Milho doce em conserva|Produtos hortícolas e derivados|Vegetais em lata ou frasco|448|0|3.1
+Milho, amido (pó)|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Amido de milho|1550|0|0.1
+Milho, grão seco cru|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1560|0|2.9
+Millet, cru, seco|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1530|0|2
+Minarina (meia margarina)|Óleos e gorduras de origem animal e vegetal e seus derivados|Mistura de óleos e gorduras|1560|0.2|0
+Mirtilo|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|183|0|3.1
+Mirtilo desidratado|Frutos e produtos derivados de frutos|Frutos secados|1330|0|22.7
+Miso, pasta de soja fermentada com arroz integral e cevada|Temperos, molhos e condimentos|Misturas de temperos|741|0|5.2
+"Molho ""Béchamel"" com manteiga"|Temperos, molhos e condimentos|Molhos salgados|544|0.3|0.2
+"Molho ""Béchamel"" com margarina"|Temperos, molhos e condimentos|Molhos salgados|583|0.1|0.2
+Molho branco com caldo de carne de vaca|Temperos, molhos e condimentos|Molhos salgados|477|0|0.3
+Molho branco com margarina|Temperos, molhos e condimentos|Molhos salgados|1020|0|0.8
+Molho de bife frito com manteiga|Temperos, molhos e condimentos|Molhos salgados|1560|1.7|0
+Molho de carne de vaca assada com azeite e margarina|Temperos, molhos e condimentos|Molhos salgados|2410|0|0.1
+Molho de carne de vaca assada com margarina|Temperos, molhos e condimentos|Molhos salgados|2110|0|0.1
+Molho de carne de vaca estufada com azeite e margarina|Temperos, molhos e condimentos|Molhos salgados|1070|0|0.1
+Molho de carne de vaca estufada com vegetais, azeite e margarina|Temperos, molhos e condimentos|Molhos salgados|1100|0|0.2
+Molho de lombo de porco frito com banha|Temperos, molhos e condimentos|Molhos salgados|2260|0.2|0
+Molho de lombo de porco frito com banha e margarina|Temperos, molhos e condimentos|Molhos salgados|2050|0.1|0
+Molho de lombo de porco frito com margarina|Temperos, molhos e condimentos|Molhos salgados|1840|0|0
+Molho de lombo de vaca frito com creme vegetal sem sal|Temperos, molhos e condimentos|Molhos salgados|1440|0.1|0
+Molho de lombo de vaca frito com margarina|Temperos, molhos e condimentos|Molhos salgados|1530|0|0
+Molho de mostarda |Temperos, molhos e condimentos|Molhos salgados|1840|0|0
+Molho de soja|Temperos, molhos e condimentos|Molhos salgados|380|0|0.8
+Molho de tomate|Temperos, molhos e condimentos|Molhos salgados|444|0|2
+"Molho de tomate, ""ketchup"""|Temperos, molhos e condimentos|Molhos salgados|506|0|1.1
+Molho de vinagrete|Temperos, molhos e condimentos|Molho de salada|2660|0|0
+Molho para francesinha|Temperos, molhos e condimentos|Molhos salgados|308|0|0.2
+Molho verde|Temperos, molhos e condimentos|Molhos salgados|1010|0|1.6
+Morango|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|141|0|2
+Morango desidratado |Frutos e produtos derivados de frutos|Frutos secados|1350|0|19.2
+Morcela crua|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1500|0.1|0.6
+Morcela grelhada sem adição de sal|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1410|0.1|0.7
+Mortadela|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1570|0.1|0
+Mousse de chocolate|Pratos compostos|Outras sobremesas de colher|1190|0|2.3
+Múcua (fruto do embondeiro, baobab)|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|869|0|67.3
+Nabiça crua|Produtos hortícolas e derivados|Couve de folhas|73|0|2.3
+Nabo (raiz) cozido|Produtos hortícolas e derivados|Nabos e similares|78|0|2.2
+Nabo (raiz) cru|Produtos hortícolas e derivados|Nabos e similares|89|0|2
+Nata maturada pasteurizada 30% gordura|Leite e produtos lácteos|Nata e produtos de nata|1260|1.1|0
+Nata para bater pasteurizada 34% gordura|Leite e produtos lácteos|Nata e produtos de nata|1330|1.2|0
+Nata pasteurizada 33% gordura|Leite e produtos lácteos|Nata e produtos de nata|1300|1.1|0
+Nata pasteurizada 36% gordura|Leite e produtos lácteos|Nata e produtos de nata|1400|1.2|0
+Nata pasteurizada para café, 15% gordura|Leite e produtos lácteos|Nata e produtos de nata|630|0.5|0
+Nata UHT 35% gordura|Leite e produtos lácteos|Nata e produtos de nata|1380|1.2|0
+"Néctar de ""tutti - frutti"""|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|197|0|0.2
+Néctar de alperce|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|237|0|0.4
+Néctar de ananás|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|195|0|0.2
+Néctar de laranja|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|183|0|0.4
+Néctar de maçã|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|205|0|0.5
+"Néctar de maçã, ""light"""|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|95|0|0.1
+Néctar de pera|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|204|0|0.6
+Néctar de pêssego|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|215|0|0.5
+"Néctar de pêssego, ""light"""|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Néctares de frutos (min. 25-50% de fruta, conforme definido na legislação da UE)|75|0|0
+Nectarina|Frutos e produtos derivados de frutos|Frutos de caroço|206|0|2.2
+Nêspera|Frutos e produtos derivados de frutos|Frutos pomáceos|216|0|2.1
+Noz macadâmia|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|3100|0|8
+Noz pecan|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|3000|0|8.3
+Noz, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2880|0|5.2
+Noz-moscada|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de sementes|2090|0|20.8
+"Óleo ""Becel"""|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3640|0.1|0
+Óleo alimentar|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3680|0.2|0
+Óleo de amendoim|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3640|0.6|0
+Óleo de coco|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3700|0|0
+Óleo de girassol|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3680|0.1|0
+Óleo de linhaça|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3700|0|0
+Óleo de palma|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3700|0|0
+Óleo de soja|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3640|0.6|0
+Óleos de milho|Óleos e gorduras de origem animal e vegetal e seus derivados|Óleos e gorduras de origem vegetal, edíveis|3680|1.5|0
+Omelete|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|564|0|0.6
+Omelete com manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|824|0.2|0
+Omelete com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|820|0|0
+Orégão seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1100|0|42.5
+Orelha de porco, crua|Carne e produtos cárneos|Outros produtos do abate de mamiferos|540|0|0
+Ostra, crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Ostras|275|0|0
+Ovas de bacalhau cruas|Peixes, mariscos, anfíbios, répteis e invertebrados|Ovas de peixe|439|0|0
+Ovas de pescada cruas|Peixes, mariscos, anfíbios, répteis e invertebrados|Ovas de peixe|351|0|0
+Ovo de codorniz, cru|Ovos e ovoprodutos|Ovos inteiros|622|0.1|0
+Ovo de galinha inteiro, cru|Ovos e ovoprodutos|Ovos inteiros|596|0|0
+Ovo de galinha líquido, pasteurizado|Ovos e ovoprodutos|Ovoprodutos líquidos|546|0|0
+Ovo de galinha, cozido|Ovos e ovoprodutos|Produtos de ovo cozinhados|621|0|0
+Ovo de galinha, escalfado|Ovos e ovoprodutos|Produtos de ovo cozinhados|624|0|0
+Ovo de galinha, estrelado|Ovos e ovoprodutos|Produtos de ovo cozinhados|803|2.7|0
+Ovo de galinha, estrelado com azeite|Ovos e ovoprodutos|Produtos de ovo cozinhados|793|0|0
+Ovo de galinha, estrelado com manteiga|Ovos e ovoprodutos|Produtos de ovo cozinhados|806|0.2|0
+Ovo de galinha, estrelado com margarina|Ovos e ovoprodutos|Produtos de ovo cozinhados|806|0|0
+Ovo de galinha, mexido com manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|817|0.2|0
+Ovo de galinha, mexido com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|813|0|0
+Ovo mexido com leite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|881|0|0.2
+Pá de carneiro assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|845|0.5|0
+Pá de carneiro, assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|1320|0.7|0
+Pá de carneiro, assada com margarina|Carne e produtos cárneos|Carne de mamíferos|1290|0.7|0
+Pá de carneiro, cozida|Carne e produtos cárneos|Carne de mamíferos|995|0.7|0
+Pá de carneiro, crua|Carne e produtos cárneos|Carne de mamíferos|815|0.6|0
+Pá de carneiro, estufada sem molho|Carne e produtos cárneos|Carne de mamíferos|995|0.7|0
+Pá de vitela crua|Carne e produtos cárneos|Carne de mamíferos|582|0.2|0
+Paio de lombo|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1200|0.1|0
+Paio de lombo entremeado|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1500|0.1|0
+Pão de centeio|Cereais e produtos à base de cereais|Pão levedado e similares|1140|0|5.8
+Pão de centeio integral|Cereais e produtos à base de cereais|Pão levedado e similares|968|0|7.1
+Pão de forma, de trigo com passas|Cereais e produtos à base de cereais|Pão levedado e similares|1230|0|3.5
+Pão de forma, de trigo enriquecido|Cereais e produtos à base de cereais|Pão levedado e similares|1200|0|3.2
+Pão de leite (trigo)|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1100|0|2.5
+Pão de ló|Cereais e produtos à base de cereais|Bolos|1520|0|1
+Pão de milho|Cereais e produtos à base de cereais|Pão levedado e similares|797|0|3.7
+Pão de mistura de trigo e centeio|Cereais e produtos à base de cereais|Pão levedado e similares|1150|0|4.3
+Pão de trigo|Cereais e produtos à base de cereais|Pão levedado e similares|1230|0|3.8
+Pão de trigo integral|Cereais e produtos à base de cereais|Pão levedado e similares|978|0|7.4
+Pão de trigo integral com passas|Cereais e produtos à base de cereais|Pão levedado e similares|1040|0|9.1
+Pão de trigo integral com sementes de sésamo|Cereais e produtos à base de cereais|Pão levedado e similares|1080|0|8.2
+Pão de trigo integral com soja|Cereais e produtos à base de cereais|Pão levedado e similares|982|0|8.6
+Pão do coração (trigo)|Cereais e produtos à base de cereais|Pão levedado e similares|1050|0|2.8
+Pão pita|Cereais e produtos à base de cereais|Pão não levedado ou achatado e produtos similares|922|0|3.1
+Pão ralado|Cereais e produtos à base de cereais|Produtos de pão adicionais|1520|0.1|3.4
+Papaia|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|190|0|2.3
+Papaia desidratada|Frutos e produtos derivados de frutos|Frutos secados|1530|0|18.5
+Pargo legítimo assado com cebola, tomate e azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|569|0|0.5
+Pargo legítimo cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|348|0|0
+Pargo legítimo cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|337|0|0
+Pargo mulato assado com cebola, tomate e azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|572|0|0.5
+Pargo mulato cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|360|0|0
+Pargo mulato cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|340|0|0
+Pasta de fígado de aves (paté), caseira |Carne e produtos cárneos|Especialidades para barrar à base de fígado|1210|0.1|0.3
+Pasta de fígado de porco (paté)|Carne e produtos cárneos|Especialidades para barrar à base de fígado|1500|0.1|0
+Pastel de bacalhau|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|949|0|1.2
+Pastel de feijão|Cereais e produtos à base de cereais|Pastelaria diversa|1360|0.2|1.3
+Pastel de nata|Cereais e produtos à base de cereais|Bolos|1260|0.3|1
+Pastel folhado|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1730|2.4|1.5
+Pastilha elástica|Açúcar e similares, confeitaria e sobremesas doces à base de água|Guloseimas (duras e moles)|1390|0|0
+Pato com pele, assado sem molho|Carne e produtos cárneos|Carne de aves|1440|0.2|0
+Pato com pele, cru|Carne e produtos cárneos|Carne de aves|1630|0.2|0
+Pato sem pele, assado com margarina|Carne e produtos cárneos|Carne de aves|1160|0|0
+Pato sem pele, cru|Carne e produtos cárneos|Carne de aves|558|0|0
+Pato sem pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|969|0|0
+Pé de porco, cru|Carne e produtos cárneos|Outros produtos do abate de mamiferos|1400|0|0
+Peito de cabrito cru|Carne e produtos cárneos|Carne de mamíferos|489|0.2|0
+Peito de cabrito estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|723|0.2|0.3
+Peito de cabrito estufado com azeite e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|736|0.2|0.3
+Peito de cabrito estufado com manteiga e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|723|0.3|0.3
+Peito de cabrito estufado com margarina e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|723|0.2|0.3
+Peito de cabrito estufado, sem molho|Carne e produtos cárneos|Carne de mamíferos|646|0.2|0
+Peito de cabrito grelhado|Carne e produtos cárneos|Carne de mamíferos|606|0.2|0
+Peito de carneiro gordo, cozido|Carne e produtos cárneos|Carne de mamíferos|1380|1.2|0
+Peito de carneiro gordo, cru|Carne e produtos cárneos|Carne de mamíferos|1640|1.6|0
+Peito de frango com pele, cozido|Carne e produtos cárneos|Carne de aves|816|0|0
+Peito de frango com pele, cru|Carne e produtos cárneos|Carne de aves|739|0|0
+Peito de frango com pele, estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|791|0|0.7
+Peito de frango com pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|780|0|0.7
+Peito de frango com pele, estufado sem molho|Carne e produtos cárneos|Carne de aves|892|0|0
+Peito de frango sem pele, cozido|Carne e produtos cárneos|Carne de aves|627|0|0
+Peito de frango sem pele, cru|Carne e produtos cárneos|Carne de aves|457|0|0
+Peito de frango sem pele, estufado com azeite e margarina |Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|523|0|0.7
+Peito de frango sem pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|512|0|0.7
+Peito de frango sem pele, estufado sem molho|Carne e produtos cárneos|Carne de aves|715|0|0
+Peito de peru com pele, cru|Carne e produtos cárneos|Carne de aves|565|0|0
+Peito de peru com pele, estufado com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|682|0|0.5
+Peito de peru sem pele, assado com margarina|Carne e produtos cárneos|Carne de aves|734|0|0
+Peito de peru sem pele, cru|Carne e produtos cárneos|Carne de aves|446|0|0
+Peito de peru sem pele, panado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|946|0|0.4
+Peito de vitela magro cozido|Carne e produtos cárneos|Carne de mamíferos|718|0.4|0
+Peito de vitela magro cru|Carne e produtos cárneos|Carne de mamíferos|614|0.4|0
+Peito de vitela magro estufado|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|867|1.6|0.2
+Peito de vitela magro estufado com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|867|0.5|0.2
+Peito de vitela magro estufado com azeite, margarina e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|867|0.5|0.2
+Peito de vitela magro estufado com margarina e óleo alimentar|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|867|0.5|0.2
+Peito de vitela magro estufado, sem molho|Carne e produtos cárneos|Carne de mamíferos|749|0.4|0
+Peixe-espada-branco cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|493|0|0
+Peixe-espada-branco frito|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|669|0|0.1
+Peixe-espada-branco grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|517|0|0
+Peixe-espada-preto cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|371|0|0
+Peixe-espada-preto frito|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|1080|0|0.1
+Peixe-espada-preto grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|467|0|0
+Peixinhos da horta|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|396|0|2.9
+Pepino cru|Produtos hortícolas e derivados|Frutos vegetais de cucurbitáceas|81|0|0.7
+Pera (5 variedades)|Frutos e produtos derivados de frutos|Frutos pomáceos|199|0|2.2
+Pera conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|514|0|1
+Pera cozida com açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|281|0|1.7
+Pera cozida sem açúcar|Frutos e produtos derivados de frutos|Frutos pomáceos|168|0|1.8
+Pera cristalizada|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|1210|0|2.2
+Pera desidratada|Frutos e produtos derivados de frutos|Frutos secados|1270|0|14
+Percebes crus|Peixes, mariscos, anfíbios, répteis e invertebrados|Crustáceos marinhos diversos|250|0|0
+Perdiz crua|Carne e produtos cárneos|Carne de aves|439|0|0
+Perdiz estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|884|0|0.2
+Perna de borrego no forno|Carne e produtos cárneos|Carne de mamíferos|702|0.2|0.1
+Perna de cabrito assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|751|0.2|0
+Perna de cabrito assada com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|751|0.2|0
+Perna de cabrito assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|569|0.2|0
+Perna de cabrito crua|Carne e produtos cárneos|Carne de mamíferos|476|0.2|0
+Perna de carneiro gorda, assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|1190|0.9|0
+Perna de carneiro gorda, crua|Carne e produtos cárneos|Carne de mamíferos|1150|1|0
+Perna de carneiro gorda, estufada sem molho|Carne e produtos cárneos|Carne de mamíferos|1410|1.2|0
+Perna de carneiro magra assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|1010|0.4|0
+Perna de carneiro magra assada com margarina|Carne e produtos cárneos|Carne de mamíferos|966|0.4|0
+Perna de carneiro magra, assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|744|0.5|0
+Perna de carneiro magra, crua|Carne e produtos cárneos|Carne de mamíferos|544|0.3|0
+Perna de carneiro magra, estufada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|837|0.3|0.6
+Perna de carneiro magra, estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|804|0.3|0.6
+Perna de carneiro magra, estufada sem molho|Carne e produtos cárneos|Carne de mamíferos|816|0.6|0
+Perna de frango sem pele, cozida|Carne e produtos cárneos|Carne de aves|621|0|0
+Perna de frango sem pele, crua|Carne e produtos cárneos|Carne de aves|470|0|0
+Perna de frango sem pele, estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|520|0|0.7
+Perna de frango sem pele, estufada com margarina |Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|509|0|0.7
+Perna de frango sem pele, estufada sem molho|Carne e produtos cárneos|Carne de aves|759|0|0
+Perna de peru com pele, assada com margarina|Carne e produtos cárneos|Carne de aves|883|0|0
+Perna de peru com pele, crua|Carne e produtos cárneos|Carne de aves|621|0|0
+Perna de peru com pele, estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|710|0|0.5
+Perna de porco gorda assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|1460|0.1|0
+Perna de porco gorda assada com margarina|Carne e produtos cárneos|Carne de mamíferos|1440|0.1|0
+Perna de porco gorda assada com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|1460|0.1|0
+Perna de porco gorda assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|1180|0.1|0
+Perna de porco gorda crua|Carne e produtos cárneos|Carne de mamíferos|992|0.1|0
+Perna de porco gorda grelhada|Carne e produtos cárneos|Carne de mamíferos|1200|0.1|0
+Perna de porco magra assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|1020|0|0
+Perna de porco magra assada com margarina|Carne e produtos cárneos|Carne de mamíferos|998|0|0
+Perna de porco magra assada com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|1020|0|0
+Perna de porco magra assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|893|0|0
+Perna de porco magra crua|Carne e produtos cárneos|Carne de mamíferos|635|0|0
+Perna de porco magra estufada com azeite e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|858|0|0.2
+Perna de porco magra estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|847|0|0.2
+Perna de porco magra estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|828|0|0.2
+Perna de porco magra estufada com óleo alimentar e banha|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|858|0|0.2
+Perna de porco magra estufada, sem molho|Carne e produtos cárneos|Carne de mamíferos|893|0|0
+Perna de porco magra grelhada|Carne e produtos cárneos|Carne de mamíferos|900|0|0
+Peru inteiro com pele, cru|Carne e produtos cárneos|Carne de aves|574|0|0
+Pescada cozida (valor médio)|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|460|0|0
+Pescada crua (valor médio)|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|351|0|0
+Pescada da África do Sul cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|462|0|0
+Pescada da África do Sul crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|341|0|0
+Pescada da África do Sul frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|734|0.1|0
+Pescada do Chile cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|454|0|0
+Pescada do Chile crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|362|0|0
+Pescada do Chile frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|715|0|0
+Pescada europeia cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|479|0|0
+Pescada europeia crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|319|0|0
+Pescada europeia frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|685|0.1|0
+Pescada frita (valor médio)|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|723|0.1|0
+Pêssego (2 variedades)|Frutos e produtos derivados de frutos|Frutos de caroço|184|0|2.3
+Pêssego, conserva em calda de açúcar|Frutos e produtos derivados de frutos|Outros frutos processados (excluindo bebidas)|365|0|1
+Picanha grelhada|Carne e produtos cárneos|Carne de mamíferos|809|0.6|0
+Picles de pepino|Produtos hortícolas e derivados|Hortícolas fermentados ou em conserva|312|0|0.5
+Pimenta branca|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1290|0|26.2
+Pimenta moída|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1140|0|26.5
+Pimenta preta|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1270|0|25.9
+Pimento cru|Produtos hortícolas e derivados|Solanaceas|111|0|2
+Pimento grelhado|Produtos hortícolas e derivados|Solanaceas|153|0|2.8
+Pinhão, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2580|0|1.9
+Pistácio torrado e salgado|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2550|0|8.5
+Pistácio torrado, sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Frutos de casca rija|2550|0|8.5
+Pizza de queijo e tomate|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1140|0.3|2.3
+Pizza de queijo, tomate e fiambre|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1180|0.3|2
+Pó achocolatado com alto teor de gordura|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|1800|0|1
+Pó achocolatado com baixo teor de gordura|Açúcar e similares, confeitaria e sobremesas doces à base de água|Chocolate e produtos de chocolate|1680|0|1
+Polvo cozido sem sal|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|434|0|0
+Polvo cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|310|0|0
+Pombo cru|Carne e produtos cárneos|Carne de aves|963|0|0
+Pota crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Lulas, chocos, polvos|317|0|0
+Preparado fermentado à base de soja (Vegurte)|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|247|0|0.9
+Presunto|Carne e produtos cárneos|Carne crua curada (ou temperada)|899|0|0
+Proteína texturizada de soja|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Proteína de soja|1380|0|16.6
+Pudim de leite e ovos|Leite e produtos lácteos|Sobremesas de colher à base de leite|1040|0|0
+Pudim flan caseiro|Leite e produtos lácteos|Sobremesas de colher à base de leite|889|0.1|0
+Pudim instantâneo em pó|Leite e produtos lácteos|Sobremesas de colher à base de leite|1740|0|1
+Pudim instantâneo preparado com leite magro|Leite e produtos lácteos|Sobremesas de colher à base de leite|437|0|0.2
+Pudim instantâneo preparado com leite meio gordo|Leite e produtos lácteos|Sobremesas de colher à base de leite|476|0.1|0.2
+Pulmões de porco, crus|Carne e produtos cárneos|Vísceras comestíveis de mamíferos, não musculares, com excepção de fígado e rim|425|0|0
+Puré de batata|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|528|0.2|1.4
+Queijada de queijo fresco|Cereais e produtos à base de cereais|Pastelaria diversa|1270|0.1|0.9
+Queijada de queijo magro|Cereais e produtos à base de cereais|Pastelaria diversa|1240|0.1|0.7
+Queijada de requeijão|Cereais e produtos à base de cereais|Pastelaria diversa|1300|0.4|0.4
+Queijo Amarelo da Beira Baixa|Leite e produtos lácteos|Queijo curado|1500|1.3|0
+Queijo Brie|Leite e produtos lácteos|Queijo curado|1330|1.3|0
+Queijo Camembert|Leite e produtos lácteos|Queijo curado|1060|0.9|0
+Queijo Cheddar|Leite e produtos lácteos|Queijo curado|1740|1.4|0
+Queijo creme para barrar|Leite e produtos lácteos|Queijo processado e creme|1090|0|0
+Queijo creme para barrar, alto teor polinsaturados|Leite e produtos lácteos|Queijo processado e creme|1090|0|0
+Queijo de Azeitão|Leite e produtos lácteos|Queijo curado|1410|1.1|0
+"Queijo de cabra ""Pure chèvre"""|Leite e produtos lácteos|Queijo curado|1190|0.8|0
+Queijo de cabra atabafado, curado|Leite e produtos lácteos|Queijo curado|1300|0.8|0
+Queijo de cabra atabafado, fresco|Leite e produtos lácteos|Queijo fresco (não curado)|839|0.5|0
+Queijo de cabra curado|Leite e produtos lácteos|Queijo curado|1590|1|0
+Queijo de Castelo Branco|Leite e produtos lácteos|Queijo curado|1470|1.3|0
+Queijo de Évora|Leite e produtos lácteos|Queijo curado|1680|1.4|0
+Queijo de mistura (vaca, cabra e ovelha)|Leite e produtos lácteos|Queijo curado|1360|0.4|0
+Queijo de Nisa|Leite e produtos lácteos|Queijo curado|1870|1.6|0
+Queijo de ovelha curado|Leite e produtos lácteos|Queijo curado|1660|1.4|0
+Queijo de ovelha, amanteigado|Leite e produtos lácteos|Queijo curado|1500|0.7|0
+Queijo de vaca curado|Leite e produtos lácteos|Queijo curado|1470|1.4|0
+Queijo de vaca curado, magro|Leite e produtos lácteos|Queijo curado|872|0.5|0
+Queijo de vaca curado, meio gordo|Leite e produtos lácteos|Queijo curado|1160|1|0
+Queijo de vaca, amanteigado|Leite e produtos lácteos|Queijo curado|1420|0.4|0
+Queijo Emmental|Leite e produtos lácteos|Queijo curado|1600|0|0
+Queijo flamengo|Leite e produtos lácteos|Queijo curado|1450|0.4|0
+Queijo flamengo light (-50% gordura)|Leite e produtos lácteos|Queijo curado|953|0.2|0
+Queijo fresco açucarado com sabor a fruta|Leite e produtos lácteos|Queijo fresco (não curado)|462|0.1|0
+Queijo fresco de cabra|Leite e produtos lácteos|Queijo fresco (não curado)|756|0.5|0
+Queijo fresco de ovelha|Leite e produtos lácteos|Queijo fresco (não curado)|849|0.5|0
+Queijo fresco magro|Leite e produtos lácteos|Queijo fresco (não curado)|405|0.1|0
+Queijo fresco meio gordo|Leite e produtos lácteos|Queijo fresco (não curado)|648|0.4|0
+Queijo fundido 40% gordura|Leite e produtos lácteos|Queijo processado e creme|1350|1.2|0
+Queijo Gouda|Leite e produtos lácteos|Queijo curado|1580|1.1|0
+Queijo Gruyère|Leite e produtos lácteos|Queijo curado|1720|0.6|0
+Queijo Mascarpone|Leite e produtos lácteos|Queijo fresco (não curado)|1890|1.2|0
+Queijo Mestiço de Tolosa|Leite e produtos lácteos|Queijo curado|1690|1.4|0
+Queijo Mozzarella fresco|Leite e produtos lácteos|Queijo fresco (não curado)|1060|0.8|0
+Queijo Parmesão|Leite e produtos lácteos|Queijo curado|1690|1.7|0
+Queijo Quark açucarado magro com sabor a fruta|Leite e produtos lácteos|Queijo fresco (não curado)|330|0|0
+Queijo Quark natural magro|Leite e produtos lácteos|Queijo fresco (não curado)|254|0|0
+Queijo Quark natural meio gordo|Leite e produtos lácteos|Queijo fresco (não curado)|519|0.4|0
+Queijo Raclette|Leite e produtos lácteos|Queijo curado|1470|1.7|0
+Queijo Roquefort|Leite e produtos lácteos|Queijo curado|1540|1.3|0
+Queijo São Jorge|Leite e produtos lácteos|Queijo curado|1700|1.5|0
+Queijo Serpa|Leite e produtos lácteos|Queijo curado|1560|1.3|0
+Queijo Serra da Estrela|Leite e produtos lácteos|Queijo fresco (não curado)|1350|1|0
+Queijo Serra da Estrela, velho|Leite e produtos lácteos|Queijo curado|1620|1.3|0
+Queque|Cereais e produtos à base de cereais|Bolos|1710|0.6|1
+Quiabo cru|Produtos hortícolas e derivados|Solanaceas|153|0|2
+Quiche de espinafres|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1140|0.5|1.4
+Quiche de vegetais|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1260|0.5|1.4
+Quiche lorraine|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1560|0.3|0.8
+"Quivi, ""Kiwi"""|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, pequenos|253|0|1.9
+"Quivi, ""Kiwi"" desidratado"|Frutos e produtos derivados de frutos|Frutos secados|1410|0|10.6
+Rabanada|Cereais e produtos à base de cereais|Pastelaria diversa|1230|0.1|0.5
+Rabanete cru|Produtos hortícolas e derivados|Rabanetes e similares|64|0|0.9
+Rábano cru|Produtos hortícolas e derivados|Rábanos e similares|370|0|7.5
+Raia crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|247|0|0
+Rancho com carne de galinha, porco e vaca|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|352|0|1.3
+Rancho com carne de porco|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|447|0|1.5
+Rebentos de alfalfa crus|Produtos hortícolas e derivados|Rebentos de alfafa|123|0|3
+Rebentos de bambu crus|Produtos hortícolas e derivados|Rebentos de bambú e similares|92|0|0.7
+Rebentos de soja crus|Produtos hortícolas e derivados|Rebentos de soja|413|0|1.7
+Rebuçados|Açúcar e similares, confeitaria e sobremesas doces à base de água|Guloseimas (duras e moles)|1620|0|0
+Requeijão de cabra|Leite e produtos lácteos|Queijo fresco (não curado)|818|0.5|0
+Requeijão de mistura (ovelha e cabra)|Leite e produtos lácteos|Queijo fresco (não curado)|566|0.5|0
+Requeijão de mistura (vaca, ovelha e cabra)|Leite e produtos lácteos|Queijo fresco (não curado)|747|0.6|0
+Requeijão de ovelha|Leite e produtos lácteos|Queijo fresco (não curado)|1020|0.7|0
+Requeijão de vaca|Leite e produtos lácteos|Queijo fresco (não curado)|619|0.5|0
+Rim de carneiro, cru|Carne e produtos cárneos|Rim de mamiferos|386|0.1|0
+Rim de carneiro, frito com margarina|Carne e produtos cárneos|Rim de mamiferos|856|0.1|0
+Rim de porco, cru|Carne e produtos cárneos|Rim de mamiferos|400|0|0
+Rim de porco, frito com margarina|Carne e produtos cárneos|Rim de mamiferos|860|0|0
+Rim de vaca, cru|Carne e produtos cárneos|Rim de mamiferos|387|0.1|0
+Rissol|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|1170|0.2|1.3
+Rissol de camarão|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|885|0|1.4
+Rissol de carne com manteiga|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|994|0.5|1.4
+Rissol de carne com margarina|Pratos compostos|Sanduíches, pizzas e outros produtos similares recheados|985|0.1|1.4
+Robalo assado com cebola, azeite, banha e manteiga|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|802|0.1|0.1
+Robalo cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|760|0|0
+Robalo cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|444|0|0
+Robalo grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|872|0|0
+Rojões de carne gorda|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1010|0.1|0.3
+Rojões de carne magra|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|585|0|0.8
+Romã|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|254|0|3.4
+Rúcula crua|Produtos hortícolas e derivados|Alfaces e outros vegetais para salada|120|0|1.6
+Safio cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|456|0|0
+Sal|Temperos, molhos e condimentos|Sal|0|0|0
+Salada de alface e tomate temperada com azeite e vinagre|Pratos compostos|Saladas|125|0|1.3
+Salada de atum|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|436|0|1.3
+Salada de bacalhau com grão|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|481|0|2.8
+Salada russa|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|478|0|1.9
+Salame|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1740|0.1|0
+Salicórnia fresca|Produtos hortícolas e derivados|Folhas do tipo espinafre|59|0|2.5
+Salmão cozido|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1130|0|0
+Salmão cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1090|0|0
+Salmão grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|1280|0|0
+Salmonete cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|573|0|0
+Salpicão|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|1710|0.1|0
+Salsa fresca|Produtos hortícolas e derivados|Ervas aromáticas|83|0|2.9
+Salsa seca|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1010|0|29.7
+Salsicha de soja|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos da carne|1040|0.1|3.6
+Salsicha fresca crua|Carne e produtos cárneos|Enchidos frescos crus|870|0.1|0
+Salsicha fresca estufada com couve e azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|581|0.1|1.3
+Salsicha fresca estufada com legumes e azeite|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|504|0|1.4
+Salsicha tipo Frankfurt|Carne e produtos cárneos|Enchidos preservados ou parcialmente preservados|739|0|0.1
+Salsicha tipo Frankfurt frita (escorrido o óleo) sem adição de sal|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|832|0|0.1
+Salsicha tipo Frankfurt grelhada sem adição de sal|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|877|0|0.1
+Sangue de porco, cru|Carne e produtos cárneos||304|0|0
+Sapateira crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Caranguejos, aranhas-marinhas|438|0|0
+Sarda cozida|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|727|0.2|0
+Sarda crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|756|0.3|0
+Sarda grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|797|0.2|0
+Sardinha frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|1250|0.6|0.3
+Sardinha gorda crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|920|0.5|0
+Sardinha gorda frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|1030|0.4|0.1
+Sardinha gorda grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|880|0.4|0
+Sardinha meio gorda conserva em água, sem espinha e sem pele|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|729|0.3|0
+Sardinha meio gorda conserva em azeite|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|852|0.3|0
+Sardinha meio gorda conserva em azeite (escorrido)|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe processado ou conservado (incluindo vísceras processadas)|780|0.3|0
+Sardinha meio gorda crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|658|0.3|0
+Sardinha meio gorda frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|726|0.3|0
+Sardinha meio gorda grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|707|0.2|0
+Seitan|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos da carne|587|0|0.7
+Sementes de abóbora, cruas, secas, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2350|0.1|10.8
+Sementes de cânhamo secas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|1760|0|22.7
+Sementes de chia|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|1880|0.1|35.1
+Sementes de coentro|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de sementes|1480|0|41.9
+Sementes de girassol, cruas, secas, miolo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2420|0.2|13.5
+Sementes de linhaça cruas|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2020|0|18
+Sementes de melão|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2440|0.1|10.8
+Sementes de mostarda|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|1870|0|12.2
+Sementes de papoila|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2340|0|10
+Sementes de sésamo|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes oleaginosas|2560|0|5.5
+Sêmola de milho|Cereais e produtos à base de cereais|Semolina|1480|0|5
+Shortening para pastelaria|Óleos e gorduras de origem animal e vegetal e seus derivados|Mistura de óleos e gorduras|3610|0.1|0
+Shortening para restaurante|Óleos e gorduras de origem animal e vegetal e seus derivados|Mistura de óleos e gorduras|3700|16.5|0
+Sidra (vinho de maçã)|Bebidas alcoólicas|Bebidas similares do vinho|199|0|0
+Sobremesa à base de soja|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|403|0|1
+Soja cozida sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|630|0|5.6
+Soja, farinha com baixo teor de gordura|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1320|0|13.5
+Soja, grão seco, cru|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Leguminosas (sementes de leguminosas secas)|1700|0|14.3
+Solha crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|382|0|0
+Solha frita|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|620|0|0.5
+Solha grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|439|0|0
+Sonhos|Cereais e produtos à base de cereais|Pastelaria de massa levedada|1620|0.1|0.7
+Sopa à lavrador|Pratos compostos|Sopas (prontas a comer)|214|0|1.1
+Sopa de abóbora|Pratos compostos|Sopas (prontas a comer)|138|0|0.5
+Sopa de agrião|Pratos compostos|Sopas (prontas a comer)|155|0|0.9
+Sopa de agrião com leite|Pratos compostos|Sopas (prontas a comer)|139|0|1
+Sopa de agrião com requeijão|Pratos compostos|Sopas (prontas a comer)|118|0|0.8
+Sopa de carne de porco|Pratos compostos|Sopas (prontas a comer)|253|0|3.4
+Sopa de cebola|Pratos compostos|Sopas (prontas a comer)|166|0|0.6
+Sopa de cenoura|Pratos compostos|Sopas (prontas a comer)|123|0|1.3
+Sopa de couve-branca|Pratos compostos|Sopas (prontas a comer)|169|0|1
+Sopa de couve-lombarda|Pratos compostos|Sopas (prontas a comer)|170|0|1.1
+Sopa de cozido|Pratos compostos|Sopas (prontas a comer)|151|0.1|0.7
+Sopa de ervilhas|Pratos compostos|Sopas (prontas a comer)|202|0|1.3
+Sopa de espinafres|Pratos compostos|Sopas (prontas a comer)|164|0|0.8
+Sopa de espinafres com ovos|Pratos compostos|Sopas (prontas a comer)|387|0|1.2
+Sopa de favas|Pratos compostos|Sopas (prontas a comer)|207|0|1.5
+Sopa de feijão|Pratos compostos|Sopas (prontas a comer)|212|0|2.8
+Sopa de feijão-branco com couve-portuguesa|Pratos compostos|Sopas (prontas a comer)|196|0|2.7
+Sopa de feijão-manteiga|Pratos compostos|Sopas (prontas a comer)|196|0|1.6
+Sopa de feijão-manteiga com couve-lombarda|Pratos compostos|Sopas (prontas a comer)|181|0|2.4
+Sopa de feijão-verde|Pratos compostos|Sopas (prontas a comer)|133|0|0.7
+Sopa de feijão-verde e cenoura|Pratos compostos|Sopas (prontas a comer)|177|0|1
+Sopa de feijão-verde e nabo|Pratos compostos|Sopas (prontas a comer)|148|0|1
+Sopa de grão à moda da avó|Pratos compostos|Sopas (prontas a comer)|448|0|3.3
+Sopa de grão com arroz, espinafres e coentros|Pratos compostos|Sopas (prontas a comer)|188|0|1.7
+Sopa de grão com espinafres |Pratos compostos|Sopas (prontas a comer)|252|0|1.8
+Sopa de grão com espinafres sem arroz|Pratos compostos|Sopas (prontas a comer)|231|0|1.9
+Sopa de nabiças (ou de grelos de nabo)|Pratos compostos|Sopas (prontas a comer)|169|0|1.1
+Sopa de peixe |Pratos compostos|Sopas (prontas a comer)|70|0|0.4
+Sopa de peixe com massa|Pratos compostos|Sopas (prontas a comer)|193|0|0.7
+Sopa de tomate|Pratos compostos|Sopas (prontas a comer)|129|0|0.7
+Sopa de vegetais|Pratos compostos|Sopas (prontas a comer)|48|0|0.8
+Sopa juliana|Pratos compostos|Sopas (prontas a comer)|130|0|1
+Sopa, caldo verde|Pratos compostos|Sopas (prontas a comer)|182|0|0.8
+Sopa, canja de galinha|Pratos compostos|Sopas (prontas a comer)|168|0|0.2
+Sopa, creme de cenoura|Pratos compostos|Sopas (prontas a comer)|143|0|0.8
+Sopa, puré de feijão|Pratos compostos|Sopas (prontas a comer)|178|0|1.9
+Sopa, puré de vegetais|Pratos compostos|Sopas (prontas a comer)|174|0|1
+Sucedâneo de café (pó) (2 marcas)|Café, cacau, chá e tisanas|Ingredientes para substitutos de café|1590|0|0
+Sucedâneo de café (pó) com 20% de café|Café, cacau, chá e tisanas|Ingredientes para substitutos de café|1520|0|0
+Sultanas|Frutos e produtos derivados de frutos|Frutos secados|1290|0|6.1
+Sumo de ananás, 100%|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de frutos (100% da fonte indicada)|179|0|0.3
+Sumo de ananás, concentrado|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumo de frutos / hortícolas concentrado|1130|0|0
+Sumo de laranja, 100% |Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de frutos (100% da fonte indicada)|179|0|0
+Sumo de laranja, concentrado|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumo de frutos / hortícolas concentrado|1160|0|0
+Sumo de limão, fresco (espremido)|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de frutos (100% da fonte indicada)|106|0|0
+Sumo de maçã, 100%|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de frutos (100% da fonte indicada)|181|0|0.2
+Sumo de pêssego, 100%|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de frutos (100% da fonte indicada)|212|0|0.3
+Sumo de tomate, 100%|Sumos e néctares de frutos e produtos hortícolas (incluindo concentrados)|Sumos de hortícolas|88|0|0.6
+Tahini |Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Derivados primários de frutos de casca rija e sementes semelhantes|2730|0|5.5
+Tâmara fresca |Frutos e produtos derivados de frutos|Frutos diversos com casca comestível|621|0|3.8
+Tâmara seca|Frutos e produtos derivados de frutos|Frutos secados|1260|0|7.8
+Tamarilho sem pele|Frutos e produtos derivados de frutos|Frutos diversos com casca não comestível, grandes|144|0|2.3
+Tamarindo cru|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiarias de frutos|1020|0|5.1
+Tamboril cru|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|312|0|0
+Tamboril grelhado|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe de mar|375|0|0
+Tângera|Frutos e produtos derivados de frutos|Frutos cítricos|172|0|1.7
+Tangerina|Frutos e produtos derivados de frutos|Frutos cítricos|188|0|1.7
+Tapioca|Ingredientes principais isolados, aditivos, aromas, fermentos e auxiliares tecnológicos|Amido de tapioca|1510|0|1.7
+Tarte de maçã|Cereais e produtos à base de cereais|Massa quebrada (tartes)|841|0.4|2
+Tarte de maçã e pêssego|Cereais e produtos à base de cereais|Massa quebrada (tartes)|945|0.2|1.9
+Tisana, infusão de ervas|Café, cacau, chá e tisanas|Tisanas|3|0|0
+Tofu frito com azeite|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|451|0|0.4
+Tofu frito com óleo de milho|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|451|0|0.4
+Tofu simples|Produtos para dietas não padronizadas, substitutos de alimentos e suplementos alimentares|Substitutos de produtos lácteos|322|0|0.3
+Tomate cherry cru|Produtos hortícolas e derivados|Solanaceas|127|0|1.6
+Tomate concentrado|Produtos hortícolas e derivados|Produtos de tomate processados|344|0|3.9
+Tomate cru|Produtos hortícolas e derivados|Solanaceas|95|0|1.3
+Tomate em conserva ao natural|Produtos hortícolas e derivados|Produtos de tomate processados|90|0|0.9
+Tomilho fresco|Produtos hortícolas e derivados|Ervas aromáticas|219|0|3
+Tomilho seco|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Ervas secas|1350|0|18.6
+Toranja|Frutos e produtos derivados de frutos|Frutos cítricos|151|0|1.6
+Torta de chocolate e chantilly|Cereais e produtos à base de cereais|Bolos|1540|0.6|1.5
+Tosta de trigo|Cereais e produtos à base de cereais|Tostas|1600|0|5.4
+Tosta de trigo integral|Cereais e produtos à base de cereais|Tostas|1570|0|7.4
+Tosta de trigo sem sal|Cereais e produtos à base de cereais|Tostas|1600|0|4.5
+Tosta de trigo simples|Cereais e produtos à base de cereais|Tostas|1600|0|4.5
+Toucinho  de porco entremeado ligeiramente salgado, cozido sem adição de sal|Carne e produtos cárneos|Tecido adiposo de mamíferos|1540|0.2|0
+Toucinho de porco entremeado fresco, cru|Carne e produtos cárneos|Tecido adiposo de mamíferos|2810|0.4|0
+Toucinho de porco entremeado fresco, grelhado sem adição de sal|Carne e produtos cárneos|Tecido adiposo de mamíferos|2790|0.4|0
+Toucinho de porco entremeado ligeiramente salgado, cru|Carne e produtos cárneos|Tecido adiposo de mamíferos|2090|0.3|0
+Toucinho de porco entremeado magro|Carne e produtos cárneos|Tecido adiposo de mamíferos|1380|0.1|0
+Tremoço cozido, sem sal|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|521|0|4.8
+Tremoço, cozido e salgado|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Sementes de leguminosas frescas (feijão, ervilhas etc.)|528|0|4.8
+Trigo Sarraceno (grão) cru|Cereais e produtos à base de cereais|Grãos de cereais (e grãos semelhantes a cereais)|1420|0|9.7
+Tripa de porco fresca|Carne e produtos cárneos|Vísceras comestíveis de mamíferos, não musculares, com excepção de fígado e rim|744|0|0
+Tripa de vaca crua|Carne e produtos cárneos|Vísceras comestíveis de mamíferos, não musculares, com excepção de fígado e rim|667|0|0
+Truta arco-íris crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|388|0|0
+Truta arco-íris grelhada|Peixes, mariscos, anfíbios, répteis e invertebrados|Peixe diádromos|499|0|0
+Túbera (trufa) crua|Produtos hortícolas e derivados|Fungos|326|0|1.5
+Uva (média, branca e tinta)|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|341|0|0.9
+Uva branca (5 variedades)|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|329|0|0.8
+Uva seca (passas)|Frutos e produtos derivados de frutos|Frutos secados|1240|0|6.1
+Uva tinta (5 variedades)|Frutos e produtos derivados de frutos|Bagas e frutos pequenos|352|0|0.9
+Vaca assada|Carne e produtos cárneos|Carne de mamíferos|1170|2.7|0
+Vaca assada com azeite e margarina|Carne e produtos cárneos|Carne de mamíferos|1170|0.6|0
+Vaca assada com margarina|Carne e produtos cárneos|Carne de mamíferos|1140|0.6|0
+Vaca assada com óleo alimentar e margarina|Carne e produtos cárneos|Carne de mamíferos|1170|0.6|0
+Vaca assada, sem molho|Carne e produtos cárneos|Carne de mamíferos|805|0.4|0
+Vaca magra cozida|Carne e produtos cárneos|Carne de mamíferos|1080|0.6|0
+Vaca magra estufada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|943|1.8|0.4
+Vaca magra estufada à jardineira|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|465|0.1|1.8
+Vaca magra estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|940|0.4|0.4
+Vaca magra estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|918|0.4|0.4
+Vaca magra estufada com óleo alimentar e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|940|0.4|0.4
+Vaca magra estufada, sem molho|Carne e produtos cárneos|Carne de mamíferos|980|0.5|0
+Vaca meio gorda estufada|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1160|2|0.4
+Vaca meio gorda estufada com azeite e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1160|0.7|0.4
+Vaca meio gorda estufada com margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1130|0.7|0.4
+Vaca meio gorda estufada com óleo alimentar e margarina|Pratos compostos|Pratos, excluindo pratos  de massa ou arroz, sanduíches e pizza|1160|0.7|0.4
+Vaca meio gorda estufada, sem molho|Carne e produtos cárneos|Carne de mamíferos|1170|0.8|0
+Vaca para assar crua|Carne e produtos cárneos|Carne de mamíferos|726|0.5|0
+Vaca para cozer ou estufar magra crua|Carne e produtos cárneos|Carne de mamíferos|732|0.4|0
+Vaca para cozer ou estufar meio gorda crua|Carne e produtos cárneos|Carne de mamíferos|947|0.7|0
+Veado cru|Carne e produtos cárneos|Carne de mamíferos|474|0.2|0
+Vieira, crua|Peixes, mariscos, anfíbios, répteis e invertebrados|Vieiras, pectens|351|0|0
+Vinagre|Temperos, molhos e condimentos|Vinagre|93|0|0
+Vinho espumante doce|Bebidas alcoólicas|Vinho|461|0|0
+Vinho espumante extra bruto|Bebidas alcoólicas|Vinho|288|0|0
+Vinho espumante meio Seco|Bebidas alcoólicas|Vinho|331|0|0
+Vinho espumante seco|Bebidas alcoólicas|Vinho|307|0|0
+Vinho generoso da Madeira|Bebidas alcoólicas|Vinhos digestivos|649|0|0
+Vinho generoso do Porto, doce|Bebidas alcoólicas|Vinhos digestivos|689|0|0
+Vinho generoso do Porto, meio seco|Bebidas alcoólicas|Vinhos digestivos|576|0|0
+Vinho generoso do Porto, seco|Bebidas alcoólicas|Vinhos digestivos|563|0|0
+Vinho maduro branco|Bebidas alcoólicas|Vinho|301|0|0
+Vinho maduro palhete|Bebidas alcoólicas|Vinho|270|0|0
+Vinho maduro tinto|Bebidas alcoólicas|Vinho|272|0|0
+Vinho rosé|Bebidas alcoólicas|Vinho|299|0|0
+Vinho verde branco|Bebidas alcoólicas|Vinho|245|0|0
+Vinho verde tinto|Bebidas alcoólicas|Vinho|237|0|0
+Wasabi, raiz crua|Leguminosas, frutos de casca rija, sementes oleaginosas e especiarias|Especiaria de de raízes e tubérculos|422|0|6.1

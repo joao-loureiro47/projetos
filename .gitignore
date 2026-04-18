@@ -1,0 +1,7 @@
+*.md
+README.md
+*.exe
+*.out
+*.bin
+*.o
+*.pyc
